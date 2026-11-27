@@ -1,0 +1,1041 @@
+{
+  "phase": "dev",
+  "run_at": "2026-10-16T17:48:15+00:00",
+  "split_seed": 20261016,
+  "contracts": [
+    "9gag",
+    "Academia",
+    "Atlas",
+    "Booking",
+    "Duolingo",
+    "Headspace",
+    "Instagram",
+    "Moves-app",
+    "Netflix",
+    "Onavo",
+    "Rovio",
+    "Skype",
+    "Snap",
+    "Spotify",
+    "Supercell",
+    "Syncme",
+    "Tinder",
+    "TrueCaller",
+    "Vimeo",
+    "Vivino",
+    "WhatsApp",
+    "WorldOfWarcraft",
+    "YouTube",
+    "Zynga",
+    "eBay"
+  ],
+  "query_categories": {
+    "USE": 56,
+    "CH": 93,
+    "TER": 110,
+    "LTD": 148,
+    "CR": 48,
+    "LAW": 32,
+    "A": 22,
+    "J": 31
+  },
+  "summaries": {
+    "bm25": {
+      "n_queries": 497,
+      "ndcg@10": 0.6030940728715899,
+      "p@5": 0.6185110663983904,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.48383476789934304
+        },
+        "CH": {
+          "n": 93,
+          "ndcg@10": 0.6205938664324522
+        },
+        "CR": {
+          "n": 48,
+          "ndcg@10": 0.6320424772467802
+        },
+        "J": {
+          "n": 31,
+          "ndcg@10": 0.7705006047640468
+        },
+        "LAW": {
+          "n": 32,
+          "ndcg@10": 0.8444642656184675
+        },
+        "LTD": {
+          "n": 148,
+          "ndcg@10": 0.5324733567029049
+        },
+        "TER": {
+          "n": 110,
+          "ndcg@10": 0.6128714344755389
+        },
+        "USE": {
+          "n": 56,
+          "ndcg@10": 0.6646407469819006
+        }
+      },
+      "ndcg@10_by_contract": {
+        "9gag": 0.6019951153350539,
+        "Academia": 0.7672382110037558,
+        "Atlas": 0.6204981276056737,
+        "Booking": 0.4811706654217958,
+        "Duolingo": 0.6505688267707103,
+        "Headspace": 0.5634757925126832,
+        "Instagram": 0.6446555609353403,
+        "Moves-app": 0.6395563477103476,
+        "Netflix": 0.7430374428871113,
+        "Onavo": 0.7497073547420345,
+        "Rovio": 0.6970977912670985,
+        "Skype": 0.44105648724954416,
+        "Snap": 0.6167480539531781,
+        "Spotify": 0.622601339843073,
+        "Supercell": 0.6876355380678028,
+        "Syncme": 0.584236469020601,
+        "Tinder": 0.4883679462986401,
+        "TrueCaller": 0.6016815282139377,
+        "Vimeo": 0.6619573727288631,
+        "Vivino": 0.6076448518779859,
+        "WhatsApp": 0.7186061545838157,
+        "WorldOfWarcraft": 0.4281004174926585,
+        "YouTube": 0.5545439309000022,
+        "Zynga": 0.7061427750696988,
+        "eBay": 0.6929470509410953
+      }
+    },
+    "minilm": {
+      "n_queries": 497,
+      "ndcg@10": 0.48640840014119635,
+      "p@5": 0.5078470824949698,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.4531596026895239
+        },
+        "CH": {
+          "n": 93,
+          "ndcg@10": 0.4482862277719278
+        },
+        "CR": {
+          "n": 48,
+          "ndcg@10": 0.5533406917530743
+        },
+        "J": {
+          "n": 31,
+          "ndcg@10": 0.5036091795217702
+        },
+        "LAW": {
+          "n": 32,
+          "ndcg@10": 0.5374592502530533
+        },
+        "LTD": {
+          "n": 148,
+          "ndcg@10": 0.46063766377051
+        },
+        "TER": {
+          "n": 110,
+          "ndcg@10": 0.5973444344431045
+        },
+        "USE": {
+          "n": 56,
+          "ndcg@10": 0.4782668853255136
+        }
+      },
+      "ndcg@10_by_contract": {
+        "9gag": 0.6460013116288992,
+        "Academia": 0.7053226237099476,
+        "Atlas": 0.501780599597063,
+        "Booking": 0.36277052947479216,
+        "Duolingo": 0.5172751925307828,
+        "Headspace": 0.5144898766382732,
+        "Instagram": 0.5504467576354407,
+        "Moves-app": 0.355825737406436,
+        "Netflix": 0.6002654084391589,
+        "Onavo": 0.6250704334551452,
+        "Rovio": 0.4837601903517233,
+        "Skype": 0.1696572176877087,
+        "Snap": 0.5320863211112502,
+        "Spotify": 0.5317772958236926,
+        "Supercell": 0.6181042675276499,
+        "Syncme": 0.5254102113756955,
+        "Tinder": 0.41873796130616797,
+        "TrueCaller": 0.46304821578540817,
+        "Vimeo": 0.42327618391974586,
+        "Vivino": 0.5752958980317407,
+        "WhatsApp": 0.6516909112693724,
+        "WorldOfWarcraft": 0.3757540298731704,
+        "YouTube": 0.424280390754016,
+        "Zynga": 0.6105181188319996,
+        "eBay": 0.48568638311583123
+      }
+    },
+    "contracts_bert": {
+      "n_queries": 497,
+      "ndcg@10": 0.6274144553392206,
+      "p@5": 0.6519114688128773,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.5795757770449107
+        },
+        "CH": {
+          "n": 93,
+          "ndcg@10": 0.6018643658132262
+        },
+        "CR": {
+          "n": 48,
+          "ndcg@10": 0.6415261619343291
+        },
+        "J": {
+          "n": 31,
+          "ndcg@10": 0.729590191349963
+        },
+        "LAW": {
+          "n": 32,
+          "ndcg@10": 0.8075565265875071
+        },
+        "LTD": {
+          "n": 148,
+          "ndcg@10": 0.5713847716491802
+        },
+        "TER": {
+          "n": 110,
+          "ndcg@10": 0.6817156816302922
+        },
+        "USE": {
+          "n": 56,
+          "ndcg@10": 0.6586767798143517
+        }
+      },
+      "ndcg@10_by_contract": {
+        "9gag": 0.6437402208992107,
+        "Academia": 0.7827150131687696,
+        "Atlas": 0.668044445102942,
+        "Booking": 0.6013830312204533,
+        "Duolingo": 0.7135772325209689,
+        "Headspace": 0.6157011505532413,
+        "Instagram": 0.6694316491517741,
+        "Moves-app": 0.6515345144512994,
+        "Netflix": 0.703461660997352,
+        "Onavo": 0.8022731011192619,
+        "Rovio": 0.6826661531001028,
+        "Skype": 0.4628645884020177,
+        "Snap": 0.6459368572456409,
+        "Spotify": 0.5366555595999575,
+        "Supercell": 0.7388667832733861,
+        "Syncme": 0.6058884833400875,
+        "Tinder": 0.5811463355217621,
+        "TrueCaller": 0.5625739437484869,
+        "Vimeo": 0.6710501619016622,
+        "Vivino": 0.6017178085248065,
+        "WhatsApp": 0.6960428380803095,
+        "WorldOfWarcraft": 0.4675210552723862,
+        "YouTube": 0.5144148978597893,
+        "Zynga": 0.7282767183805359,
+        "eBay": 0.7491367582493063
+      }
+    }
+  },
+  "comparisons": {
+    "bm25_vs_minilm": {
+      "ndcg@10_gain": 0.11668567273039354,
+      "query_wins": 323,
+      "query_ties": 38,
+      "query_losses": 136,
+      "contract_win_share": 0.96
+    },
+    "bm25_vs_contracts_bert": {
+      "ndcg@10_gain": -0.024320382467630686,
+      "query_wins": 190,
+      "query_ties": 72,
+      "query_losses": 235,
+      "contract_win_share": 0.28
+    },
+    "minilm_vs_bm25": {
+      "ndcg@10_gain": -0.11668567273039354,
+      "query_wins": 136,
+      "query_ties": 38,
+      "query_losses": 323,
+      "contract_win_share": 0.04
+    },
+    "minilm_vs_contracts_bert": {
+      "ndcg@10_gain": -0.14100605519802423,
+      "query_wins": 117,
+      "query_ties": 40,
+      "query_losses": 340,
+      "contract_win_share": 0.04
+    },
+    "contracts_bert_vs_bm25": {
+      "ndcg@10_gain": 0.024320382467630686,
+      "query_wins": 235,
+      "query_ties": 72,
+      "query_losses": 190,
+      "contract_win_share": 0.72
+    },
+    "contracts_bert_vs_minilm": {
+      "ndcg@10_gain": 0.14100605519802423,
+      "query_wins": 340,
+      "query_ties": 40,
+      "query_losses": 117,
+      "contract_win_share": 0.96
+    }
+  },
+  "costs": {
+    "bm25": {
+      "latency_ms_median": 1.7668500004219823,
+      "latency_ms_p95": 2.743835005821893,
+      "model_mb": 0.0,
+      "index_mb": 1.71196,
+      "n_parameters_m": 0.0
+    },
+    "minilm": {
+      "latency_ms_median": 22.41344999492867,
+      "latency_ms_p95": 50.65502999859743,
+      "model_mb": 91.614939,
+      "index_mb": 14.18048,
+      "n_parameters_m": 22.713216
+    },
+    "contracts_bert": {
+      "latency_ms_median": 108.48220000480069,
+      "latency_ms_p95": 287.9137900061322,
+      "model_mb": 440.709205,
+      "index_mb": 28.360832,
+      "n_parameters_m": 109.48224
+    }
+  },
+  "failures": {
+    "bm25_zero_p@5": {
+      "count": 53,
+      "examples": [
+        {
+          "query": "subscriber shall be responsible for reviewing and becoming familiar with any such modifications.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "airbnb can not guarantee the accuracy or quality of such translations and members are responsible for reviewing and verifying the accuracy of such translations.",
+              "categories": []
+            },
+            {
+              "text": "9.1 hosts and guests are responsible for any modifications to a booking that they make via the airbnb platform or direct airbnb customer service to make (\" booking modifications \"), and agree to pay any additional listing fees, host fees or guest fees and/or taxes associated with such booking modifications.",
+              "categories": []
+            },
+            {
+              "text": "vimeo shall not be responsible for the loss of such content.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "to the fullest extent allowed by law, 9gag, inc disclaims any liability or responsibility for the accuracy, reliability, availability, completeness, legality or operability of the material or services provided on this site.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.069,
+          "top3": [
+            {
+              "text": "microsoft does not guarantee the accuracy, completeness, reliability, availability or timeliness of inferences and personalized experiences provided by cortana.",
+              "categories": []
+            },
+            {
+              "text": "without limiting the foregoing, you understand that, to the maximum extent permitted by applicable law, we make no warranty regarding the quality, accuracy, timeliness, truthfulness, completeness or reliability of any of the services or any content.",
+              "categories": []
+            },
+            {
+              "text": "in particular, to the fullest extent permitted by law, we make no representation or warranties about the accuracy, completeness, or suitability for any purpose of the advice, other materials and information published as part of the products.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "you acknowledge and agree that it is your responsibility to review this user agreement periodically to familiarize yourself with any modifications.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "although tinder reserves the right to review and remove content that violates this agreement, such content is the sole responsibility of the user who posts it, and tinder can not guarantee that all content will comply with this agreement.",
+              "categories": [
+                "CR",
+                "LTD"
+              ]
+            },
+            {
+              "text": "it is your responsibility to check these terms of use periodically for changes.",
+              "categories": []
+            },
+            {
+              "text": "it is your responsibility to carefully review those terms and conditions.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "we are not responsible or liable for (and have no obligation to verify) any wrong or misspelled email address or inaccurate or wrong (mobile) phone number or credit card number.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "except as may be required to register and/or maintain your account, do not submit personally identifiable information (e.g. first and last name together, password, phone number, address, credit or debit card number, medical information, e-mail address, or other contact information) on the service.",
+              "categories": []
+            },
+            {
+              "text": "if you gave us your phone number in connection with your microsoft account or skype account, then we may send service notifications to you via sms (text message), including to verify your identity before registering your mobile phone number.",
+              "categories": []
+            },
+            {
+              "text": "account registration requires you to submit to uber certain personal information, such as your name, address, mobile phone number and age, as well as at least one valid payment method (either a credit card or accepted payment partner).",
+              "categories": []
+            }
+          ]
+        }
+      ]
+    },
+    "minilm_zero_p@5": {
+      "count": 82,
+      "examples": [
+        {
+          "query": "in conjunction with the limitation of warranties as explained above, you expressly understand and agree that any claim against us shall be limited to the amount you paid, if any, for use of products and/or services.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.069,
+          "top3": [
+            {
+              "text": "limitation of liability and disclaimer of warranties.",
+              "categories": []
+            },
+            {
+              "text": "the foregoing disclaimer of warranties will apply to the maximum extent permitted by applicable law.",
+              "categories": []
+            },
+            {
+              "text": "any implied warranties prescribed by statute are expressly limited to the warranty period described above.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "these terms and conditions, as may be amended from time to time, apply to all our services directly or indirectly (through distributors) made available online, through any mobile device, by email or by telephone.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "we may also provide notice of or ask you to accept supplemental terms relating to specific products or services, which are incorporated into these terms by this reference.",
+              "categories": []
+            },
+            {
+              "text": "these terms of service (\" terms \") apply to your purchase, access to and use of any services.",
+              "categories": []
+            },
+            {
+              "text": "in such cases the other terms of service will be posted on the relevant service to which they apply.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "if you are paying a reservation by credit card or debit card processed by enett international (uk) limited, the transaction shall be governed by the laws of england and wales, to the extent permitted by applicable laws.",
+          "categories": [
+            "LAW"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "once your order has been confirmed your credit or debit card will have been authorised and the amount marked for payment.",
+              "categories": []
+            },
+            {
+              "text": "when you book a reservation facilitated by instant booking, we will collect your payment information and transmit it to the supplier to complete the transaction, as described in our privacy policy.",
+              "categories": []
+            },
+            {
+              "text": "please note that the supplier, not tripadvisor, processes your payment and fulfills your reservation.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "booking.com disclaims any liability or responsibility for any communication with the supplier on or through its platform.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.203,
+          "top3": [
+            {
+              "text": "we hereby disclaim liability for all third-party products, including any third-party products offered by our partners.",
+              "categories": []
+            },
+            {
+              "text": "we also disclaim any warranties of merchantability, fitness for a particular purpose and non-infringement.",
+              "categories": []
+            },
+            {
+              "text": "accordingly, the company parties disclaim all warranties, including, but not limited to, the warranties of title, merchantability, non-infringement of third parties rights, and fitness for particular purpose.",
+              "categories": []
+            }
+          ]
+        }
+      ]
+    },
+    "contracts_bert_zero_p@5": {
+      "count": 48,
+      "examples": [
+        {
+          "query": "subscriber shall be responsible for reviewing and becoming familiar with any such modifications.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "you should review such terms before making any purchase or using any third party product or service and skype shall not be responsible for your failure to do so.",
+              "categories": []
+            },
+            {
+              "text": "the revised terms shall become effective upon such publishing or notification to the user.",
+              "categories": []
+            },
+            {
+              "text": "continued use of the services after any such changes shall constitute your consent to such changes.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "to the fullest extent allowed by law, 9gag, inc disclaims any liability or responsibility for the accuracy, reliability, availability, completeness, legality or operability of the material or services provided on this site.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.137,
+          "top3": [
+            {
+              "text": "without derogating from the aforesaid, onavo and its licensors make no representation, warranty, or guaranty as to the reliability, timeliness, quality, suitability, truth, availability, accuracy or completeness of the services, the onavo tools or any content.",
+              "categories": []
+            },
+            {
+              "text": "academia.edu makes no warranty regarding the quality of any products, services or collective content purchased or obtained through the site or services or the accuracy, timeliness, truthfulness, completeness or reliability of any content obtained through the site or services.",
+              "categories": []
+            },
+            {
+              "text": "the company makes no warranty or representations, whether express or implied in connection with the service and your use of the service or any information provided or otherwise disseminated in connection with the service (including user submissions), and shall not be held liable or responsible, with respect to the service and its quality, fitness for any particular purpose and promises of specific results, lack of accuracy, availability in any location, correctness, performance, merchantability, completeness, continuity, reliability, error or malware free, network-related problems, non-infringement of third party rights and security of the service, its content or any part thereof.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "we reserve the right to adjust, refuse or remove reviews at our sole discretion.",
+          "categories": [
+            "CR"
+          ],
+          "ndcg@10": 0.069,
+          "top3": [
+            {
+              "text": "we reserve the right to refuse or cancel orders at any time and at our sole discretion.",
+              "categories": []
+            },
+            {
+              "text": "we reserve the right to modify or terminate free trials at any time, without notice and in our sole discretion.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "we also retain the right to create limits on use and storage at our sole discretion at any time.",
+              "categories": [
+                "CH"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "duolingo may manage, regulate, control, modify, or eliminate virtual items at any time, with or without notice.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.273,
+          "top3": [
+            {
+              "text": "rovio may manage, regulate, control, modify or eliminate virtual goods at any time, with or without notice.",
+              "categories": [
+                "CH",
+                "CR"
+              ]
+            },
+            {
+              "text": "supercell may manage, regulate, control, modify or eliminate virtual items and/or merchandise at any time, with or without notice.",
+              "categories": [
+                "CR"
+              ]
+            },
+            {
+              "text": "tinder may manage, regulate, control, modify or eliminate virtual items at any time.",
+              "categories": [
+                "CH"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "minilm_worst_vs_bm25": [
+      {
+        "dense": {
+          "query": "your continued use of qik premium after publication on the skype website shall constitute your acceptance to be bound by the terms and conditions of the revised fair usage policy.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "fair usage policies may apply to your use of skype.",
+              "categories": []
+            },
+            {
+              "text": "you can find these policies at: http://www.skype.com/en/legal/fair-usage/",
+              "categories": []
+            },
+            {
+              "text": "if you want to use any application program interface (\" api \") exposed or made available by skype you must comply with the applicable licensing terms, which are available at www.skype.com/go/legal.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "your continued use of qik premium after publication on the skype website shall constitute your acceptance to be bound by the terms and conditions of the revised fair usage policy.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 1.0,
+          "top3": [
+            {
+              "text": "any continued use by you of the services following publication or notification of revised terms shall constitute your acceptance to the revised terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "your continued use of the service after the date the modified terms are posted will constitute your acceptance of the modified terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "if you do not terminate your agreement before the date the revised terms become effective, your continued access to or use of the airbnb platform will constitute acceptance of the revised terms.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "5.8 notice and take-down if skype receives any notification that any material that you post, upload, edit, host, share and/or publish on the skype website or through the software (excluding your private communications) (\" user submission \") is inappropriate, infringes any rights of any third party, or if skype wishes to remove your user submission for any reason whatsoever, skype reserves the right to automatically remove such user submission for any reason immediately or within such other timescales as may be decided from time to time by skype in its sole discretion.",
+          "categories": [
+            "CR"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "you can find these policies at: http://www.skype.com/en/legal/fair-usage/",
+              "categories": []
+            },
+            {
+              "text": "to cancel your skype account please submit a support request to http://go.microsoft.com/fwlink/p/?linkid=618280.",
+              "categories": []
+            },
+            {
+              "text": "you are responsible for all activity that occurs under your microsoft account or skype account.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "5.8 notice and take-down if skype receives any notification that any material that you post, upload, edit, host, share and/or publish on the skype website or through the software (excluding your private communications) (\" user submission \") is inappropriate, infringes any rights of any third party, or if skype wishes to remove your user submission for any reason whatsoever, skype reserves the right to automatically remove such user submission for any reason immediately or within such other timescales as may be decided from time to time by skype in its sole discretion.",
+          "categories": [
+            "CR"
+          ],
+          "ndcg@10": 0.931,
+          "top3": [
+            {
+              "text": "tripadvisor nevertheless reserves the right for any reason in its sole discretion to remove without notice any user messages and/or site content.",
+              "categories": [
+                "CR"
+              ]
+            },
+            {
+              "text": "however, vivino reserves the right to (i) remove, suspend, edit or modify any content in its sole discretion, including without limitation any user submissions at any time, without notice to you and for any reason (including, but not limited to, upon receipt of claims or allegations from third parties or authorities relating to such content or if vivino is concerned that you may have violated these terms of use), or for no reason at all and (ii) to remove, suspend or block any user submissions from the service.",
+              "categories": [
+                "CH",
+                "CR",
+                "TER"
+              ]
+            },
+            {
+              "text": "supercell reserves the right in its sole discretion to review, monitor, prohibit, edit, delete, disable access to or otherwise make unavailable any user content (including without limitation your user content) without notice for any reason or for no reason at any time.",
+              "categories": [
+                "CR"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "minilm_best_vs_bm25": [
+      {
+        "dense": {
+          "query": "should onavo become aware that you have violated section 4.2 above, onavo shall be entitled, at its own discretion, to remove the content in violation immediately, terminate your user account under section 9 below and/or notify the relevant authorities.",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.905,
+          "top3": [
+            {
+              "text": "upon any such suspension, deactivation, or termination, we may delete or remove your content and other information related to your account.",
+              "categories": [
+                "CR"
+              ]
+            },
+            {
+              "text": "if we determine that you are violating the community guidelines or otherwise have breached the terms, we may take actions to address the issue, including, but not limited to, terminating your right to use the services, removing your user-generated content, taking legal action against you (in which case you agree that we may recover reasonable costs and attorneys ' fees) or disclosing information to law enforcement authorities.",
+              "categories": [
+                "CR",
+                "TER"
+              ]
+            },
+            {
+              "text": "we reserve the right to remove content alleged to be infringing without prior notice, at our sole discretion, and without liability to you.",
+              "categories": [
+                "CR"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "should onavo become aware that you have violated section 4.2 above, onavo shall be entitled, at its own discretion, to remove the content in violation immediately, terminate your user account under section 9 below and/or notify the relevant authorities.",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.262,
+          "top3": [
+            {
+              "text": "4.2 you must notify youtube immediately of any breach of security or unauthorised use of your youtube account that you become aware of.",
+              "categories": []
+            },
+            {
+              "text": "viber shall be entitled to monitor your user account and password and, at its discretion, require you to change your password.",
+              "categories": []
+            },
+            {
+              "text": "7.8 on becoming aware of any potential violation of these terms, youtube reserves the right (but shall have no obligation) to decide whether content complies with the content requirements set out in these terms and may remove such content and/or terminate a user's access for uploading content which is in violation of these terms at any time, without prior notice and at its sole discretion.",
+              "categories": [
+                "CR",
+                "TER"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "you will be deemed to have accepted such changes by continuing to use the service.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.934,
+          "top3": [
+            {
+              "text": "your continued use of the services after any such change constitutes your acceptance of the new terms of service.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "in some cases, we will notify you in advance, and your continued use of the service after the changes have been made will constitute your acceptance of the changes.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "if you continue to use the services after the changes are posted you agree to the changes.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "you will be deemed to have accepted such changes by continuing to use the service.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.284,
+          "top3": [
+            {
+              "text": "you will be deemed to have accepted such changes by continuing to use the rovio services.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "if we make changes, we will give a notification to you via email or by other appropriate means; if you do not object to these changes within 4 weeks after they have been communicated to you, the changes will be deemed to be accepted (the notification will inform you accordingly).",
+              "categories": []
+            },
+            {
+              "text": "we will notify you before we make material changes to these terms and give you an opportunity to review the revised terms before continuing to use the fitbit service.",
+              "categories": []
+            }
+          ]
+        }
+      }
+    ],
+    "contracts_bert_worst_vs_bm25": [
+      {
+        "dense": {
+          "query": "you agree to our terms of service (\" terms \") by installing, accessing, or using our apps, services, features, software, or website (together, \" services \").",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.208,
+          "top3": [
+            {
+              "text": "these terms and conditions (\" terms of service \") govern your access to and use of crowdtangle's website, platform integrations and other features or services (collectively, our \" services \"), and any and all information, text, graphics, photos or other materials uploaded, downloaded, or appearing on the services (collectively \" content \").",
+              "categories": []
+            },
+            {
+              "text": "by accessing or using the instagram website, the instagram service, or any applications (including mobile applications) made available by instagram (together, the \" service \"), however accessed, you agree to be bound by these terms of use (\" terms of use \").",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "these terms of service (these \" terms \") govern your use of the app, our website (http://msqrd.me/ or the \" site \") and other features, functionality, products, and services we offer or make available (collectively, the \" services \").",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "you agree to our terms of service (\" terms \") by installing, accessing, or using our apps, services, features, software, or website (together, \" services \").",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.936,
+          "top3": [
+            {
+              "text": "by installing, using or otherwise accessing the service, you agree to these terms of service.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "by accessing or using the instagram website, the instagram service, or any applications (including mobile applications) made available by instagram (together, the \" service \"), however accessed, you agree to be bound by these terms of use (\" terms of use \").",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "by installing, accessing or using the rovio services you explicitly agree with the terms and conditions of rovio's privacy policy and to any terms and conditions included therein by reference.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "any such unmoderated content will not be covered by constitutional protection under the swedish fundamental law on freedom of expression as per the paragraph above and truecaller will not be liable for the publication of such content.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "7.7 you agree that content you submit to the service will not contain any third party copyright material, or material that is subject to other third party proprietary rights (including rights of privacy or rights of publicity), unless you have a formal licence or permission from the rightful owner, or are otherwise legally entitled, to post the material in question and to grant youtube the licence referred to in paragraph 8.1 below.",
+              "categories": []
+            },
+            {
+              "text": "14.3 you agree that if youtube does not exercise or enforce any legal right or remedy which is contained in the terms (or which youtube has the benefit of under any applicable law), this will not be taken to be a formal waiver of youtube's rights and that those rights or remedies will still be available to youtube.",
+              "categories": []
+            },
+            {
+              "text": "if not expressly prohibited by mandatory legislation, you hereby waive any moral rights of paternity, publication, reputation, or attribution with respect to rovio's and other players ' use and enjoyment of such assets in connection with the rovio services and related goods and services under applicable law.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "any such unmoderated content will not be covered by constitutional protection under the swedish fundamental law on freedom of expression as per the paragraph above and truecaller will not be liable for the publication of such content.",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.702,
+          "top3": [
+            {
+              "text": "none of your content will be subject to any obligation of confidence on the part of instagram, and instagram will not be liable for any use or disclosure of any content you provide.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "for the avoidance of doubt, the company will not be liable for any unauthorized use of user content by any user.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "the company does not guarantee the accuracy, integrity, appropriateness or quality of any user content, and under no circumstances will the company be liable in any way for any user content.",
+              "categories": [
+                "LTD"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "contracts_bert_best_vs_bm25": [
+      {
+        "dense": {
+          "query": "blizzard entertainment reserves the right to terminate this agreement as follows: if you fail to comply with any terms contained in this agreement, blizzard entertainment will provide you with a warning of your non-compliance.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 1.0,
+          "top3": [
+            {
+              "text": "nintendo may terminate this agreement, or any part of this agreement, at any time, without notice if you breach the terms of this agreement.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "notwithstanding any other remedies available to truecaller, you agree that truecaller may suspend or terminate your use of the services without notice if you use the services or the content in any prohibited manner, and that such use will be deemed a material breach of these terms.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "if you breach any of these terms, academia.edu will have the right to suspend or disable your account or terminate these terms, at its sole discretion and without prior notice to you.",
+              "categories": [
+                "TER"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "blizzard entertainment reserves the right to terminate this agreement as follows: if you fail to comply with any terms contained in this agreement, blizzard entertainment will provide you with a warning of your non-compliance.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.274,
+          "top3": [
+            {
+              "text": "in case of minor breaches nintendo will provide you with a prior warning of your non-compliance and give you an opportunity to remedy this.",
+              "categories": []
+            },
+            {
+              "text": "termination: this eula will terminate automatically if you fail to comply with its terms and conditions.",
+              "categories": []
+            },
+            {
+              "text": "these terms will automatically terminate if you fail to comply with them.",
+              "categories": [
+                "TER"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "supercell reserves the right to take action as a result, which may include terminating your account and prohibiting you from using the service in whole or in part.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 1.0,
+          "top3": [
+            {
+              "text": "if you breach any of these terms, academia.edu will have the right to suspend or disable your account or terminate these terms, at its sole discretion and without prior notice to you.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "linkedin reserves the right to restrict, suspend, or terminate your account if linkedin believes that you may be in breach of this contract or law or are misusing the services (e.g. violating any do and do n'ts).",
+              "categories": [
+                "CH",
+                "TER"
+              ]
+            },
+            {
+              "text": "tinder reserves the right to investigate and / or terminate your account without a refund of any purchases if you have misused the service or behaved in a way that tinder regards as inappropriate or unlawful, including actions or communications that occur off the service but involve users you meet through the service.",
+              "categories": [
+                "TER"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "supercell reserves the right to take action as a result, which may include terminating your account and prohibiting you from using the service in whole or in part.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.244,
+          "top3": [
+            {
+              "text": "nintendo may from time to time change the nintendo account service, in part or in whole, for the benefit of the nintendo account service users.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "you acknowledge that the nintendo account service may be changed, in part or in whole, at any time and any user-generated content may be deleted from the nintendo account service at any time.",
+              "categories": [
+                "CH",
+                "CR"
+              ]
+            },
+            {
+              "text": "you acknowledge that vivino has no control over, and no duty to take any action regarding: which users gains access to the service; what content you access via the service; what effects the content may have on you; how you may interpret or use the content; or what actions you may take as a result of having been exposed to the content.",
+              "categories": []
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "selection": {
+    "selected": "bm25",
+    "numeric_rule_result": "contracts_bert",
+    "production_gate_rejected": {
+      "contracts_bert": "Section 8 gate: +0.024 dev nDCG@10 does not justify ~80x latency, +441 MB model and the weakest paraphrase-probe behaviour (dev-only decision, pre-holdout)."
+    },
+    "frozen_at": "2026-10-16T17:48:15+00:00",
+    "rule": "start at bm25; switch to a more complex method only if dev nDCG@10 gain >= 0.02 and it wins on >= 60% of dev query contracts; then apply the plan section 8 production gate",
+    "rule_log": [
+      "minilm vs bm25: gain=-0.1167, contract win share=0.04 -> keep bm25",
+      "contracts_bert vs bm25: gain=+0.0243, contract win share=0.72 -> switch"
+    ],
+    "split_seed": 20261016,
+    "dev_ndcg@10": {
+      "bm25": 0.6030940728715899,
+      "minilm": 0.48640840014119635,
+      "contracts_bert": 0.6274144553392206
+    }
+  }
+}

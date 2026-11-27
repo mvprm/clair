@@ -1,0 +1,1461 @@
+{
+  "P01": {
+    "query": {
+      "id": "P01",
+      "subset": "dev",
+      "intent": "TER",
+      "type": "paraphrase",
+      "query": "We can shut down your profile whenever we want, without telling you first."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we can each end this contract anytime we want.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 19.1995
+        },
+        {
+          "text": "we want to address your concerns without needing a formal legal case.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 17.8178
+        },
+        {
+          "text": "informal dispute resolution: we want to address your concerns without needing a formal legal case.",
+          "categories": [],
+          "contracts": [
+            "Fitbit"
+          ],
+          "score": 16.7604
+        },
+        {
+          "text": "you may not be able to access world of warcraft whenever you want, and there may be extended periods of time where you can not access world of warcraft.",
+          "categories": [],
+          "contracts": [
+            "WorldOfWarcraft"
+          ],
+          "score": 16.6197
+        },
+        {
+          "text": "additionally, blizzard entertainment may be required to \" shut down \" one or more servers to repair the hardware, or software, related to world of warcraft.",
+          "categories": [],
+          "contracts": [
+            "WorldOfWarcraft"
+          ],
+          "score": 16.556
+        }
+      ],
+      "minilm": [
+        {
+          "text": "we can deactivate your account at any time.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.6388
+        },
+        {
+          "text": "for example, we may deactivate your account due to prolonged inactivity, and we may reclaim your username at any time for any reason.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.5734
+        },
+        {
+          "text": "upon any such suspension, deactivation, or termination, we may delete or remove your content and other information related to your account.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Fitbit"
+          ],
+          "score": 0.5494
+        },
+        {
+          "text": "you may deactivate your account with our service at any time, for any reason (or no reason).",
+          "categories": [],
+          "contracts": [
+            "Evernote"
+          ],
+          "score": 0.5425
+        },
+        {
+          "text": "if we disable your account, you will not create another one without our permission.",
+          "categories": [],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 0.5417
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "you can stop using our services at any time, although we'll be sorry to see you go.",
+          "categories": [],
+          "contracts": [
+            "Google"
+          ],
+          "score": 0.8688
+        },
+        {
+          "text": "we need your permission to do things like hosting your stuff, backing it up, and sharing it when you ask us to.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.8665
+        },
+        {
+          "text": "if we do so, we'll give you reasonable prior notice so that you can export your stuff from our systems.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.8595
+        },
+        {
+          "text": "we may send you a reminder when your free trial is about to end, but we do not guarantee any such notifications.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.8576
+        },
+        {
+          "text": "when you ask us to close your microsoft account, we will put it in a suspended state for 60 days just in case you change your mind.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8525
+        }
+      ]
+    }
+  },
+  "P02": {
+    "query": {
+      "id": "P02",
+      "subset": "dev",
+      "intent": "LTD",
+      "type": "vocabulary substitution",
+      "query": "The company is not responsible if you lose money because the website was down."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "you acknowledge that niantic is not required to provide a refund for any reason, and that you will not receive money or other compensation for unused virtual money and virtual goods when your account is closed, whether such closure was voluntary or involuntary.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "PokemonGo"
+          ],
+          "score": 15.205
+        },
+        {
+          "text": "this means that if we or you do not commence an arbitration within one year after the dispute first arose, then the arbitration will be dismissed because it was started too late.",
+          "categories": [],
+          "contracts": [
+            "Masquerade"
+          ],
+          "score": 15.1511
+        },
+        {
+          "text": "you agree that (a) purchase of virtual money involves immediate download of such content; and (b) you lose your right of withdrawal once your purchase is complete.",
+          "categories": [],
+          "contracts": [
+            "PokemonGo"
+          ],
+          "score": 14.5763
+        },
+        {
+          "text": "you acknowledge that this eula is between you and the company only, not with apple, and apple is not responsible for the apps or the content thereof.",
+          "categories": [],
+          "contracts": [
+            "musically"
+          ],
+          "score": 14.2643
+        },
+        {
+          "text": "you acknowledge that supercell is not required to provide a refund for any reason, and that you will not receive money or other compensation for unused virtual items when an account is closed, whether such closure was voluntary or involuntary.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Supercell"
+          ],
+          "score": 13.6355
+        }
+      ],
+      "minilm": [
+        {
+          "text": "we will not be liable if, for any reason, our site or our service is unavailable at any time or for any period.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.6383
+        },
+        {
+          "text": "we are also not responsible for any damage, loss or offense caused or alleged to be caused by, or in connection with, the use of or reliance on such websites or services.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 0.5764
+        },
+        {
+          "text": "subject to the foregoing, you use this website at your own risk and in no event shall the tripadvisor media group companies (or their officers, directors and affiliates) be liable for any direct, indirect, punitive, incidental, special, or consequential lossses or damages or any loss of income, profits, goodwill, data, contracts, use of money, or loss or damages arising from or conntected in any way to business interruption of any type arising out of, or in any way connected with, your access to, display of or use of this website or with the delay or inability to access, display or use this website (including, but not limited to, your reliance upon reviews and opinions appearing on this website; any computer viruses, information, software, linked sites, products, and services obtained through this website; or otherwise arising out of the access to, display of or use of this website) whether based on a theory of negligence, contract, tort, strict liability, or otherwise, and even if tripadvisor has been advised of the possibility of such damages.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "TripAdvisor"
+          ],
+          "score": 0.5598
+        },
+        {
+          "text": "to the extent permitted by law, we exclude all liability (whether arising in contract, in negligence or otherwise) for loss or damage which you or any third party may incur in connection with our site, our service, and any website linked to our site and any materials posted on it.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.5588
+        },
+        {
+          "text": "by using the service you hereby agree that the company shall not be responsible for any damage, claim or liability in connection with your use of any third party sites, including without limitation third party sites to which you have arrived via the service.",
+          "categories": [],
+          "contracts": [
+            "Syncme"
+          ],
+          "score": 0.5555
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "this will apply even if you stop using the services or your account is deleted.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8861
+        },
+        {
+          "text": "you are responsible for anything that happens through your account unless you close it or report misuse.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8586
+        },
+        {
+          "text": "you should have a regular backup plan as microsoft won't be able to retrieve your content or data once your account is closed.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8555
+        },
+        {
+          "text": "it also applies even after you stopped using your zynga account or deleted it.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8543
+        },
+        {
+          "text": "your account and its content may be deleted if your subscription is not renewed.",
+          "categories": [],
+          "contracts": [
+            "Vimeo"
+          ],
+          "score": 0.8536
+        }
+      ]
+    }
+  },
+  "P03": {
+    "query": {
+      "id": "P03",
+      "subset": "dev",
+      "intent": "CH",
+      "type": "paraphrase",
+      "query": "These rules may be updated at any moment and continuing to use the app means you accept the new version."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "as permitted by local law, you accept the new price by continuing to use the spotify service after the price change takes effect.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 21.2904
+        },
+        {
+          "text": "you may be required to enter into an updated version of these terms to be able to download or otherwise take advantage of any updates.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 19.6631
+        },
+        {
+          "text": "you accept these terms by creating a microsoft account or skype account, through your use of the services, or by continuing to use the services after being notified of a change to these terms.",
+          "categories": [
+            "USE"
+          ],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 17.3823
+        },
+        {
+          "text": "our right to terminate these terms means that we may stop providing you with any services, or impose new or additional limits on your ability to use the services.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 17.0678
+        },
+        {
+          "text": "your account may automatically provide you access and means to use new services that we create.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 17.0021
+        }
+      ],
+      "minilm": [
+        {
+          "text": "the following terms and conditions apply to you only if you are using the apps from the apple app store.",
+          "categories": [],
+          "contracts": [
+            "Duolingo"
+          ],
+          "score": 0.6404
+        },
+        {
+          "text": "you agree to comply with any applicable third party terms, when using the apps.",
+          "categories": [],
+          "contracts": [
+            "musically"
+          ],
+          "score": 0.6288
+        },
+        {
+          "text": "your use of any app must comply with the app store terms of service.",
+          "categories": [],
+          "contracts": [
+            "Duolingo"
+          ],
+          "score": 0.6207
+        },
+        {
+          "text": "you will be deemed to have accepted such changes by continuing to use the service.",
+          "categories": [
+            "USE"
+          ],
+          "contracts": [
+            "Supercell"
+          ],
+          "score": 0.6036
+        },
+        {
+          "text": "you may be required to enter into an updated version of these terms to be able to download or otherwise take advantage of any updates.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.5938
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "your continued use of our services after we publish or send a notice about our changes to these terms means that you are consenting to the updated terms.",
+          "categories": [
+            "USE"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8987
+        },
+        {
+          "text": "if you continue to use the services after the changes are posted you agree to the changes.",
+          "categories": [
+            "USE"
+          ],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8971
+        },
+        {
+          "text": "you must sign into xbox services at least once in a five-year period, otherwise you may lose access to the gamertag associated with your account and that gamertag may become available for use by others.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8945
+        },
+        {
+          "text": "accordingly, note that the above license to your user-generated content continues even if you stop using the services.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.8934
+        },
+        {
+          "text": "you may be required to enter into an updated version of these terms to be able to download or otherwise take advantage of any updates.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.8903
+        }
+      ]
+    }
+  },
+  "P04": {
+    "query": {
+      "id": "P04",
+      "subset": "dev",
+      "intent": "A",
+      "type": "vocabulary substitution",
+      "query": "Any disagreement must be settled by a private referee instead of a judge."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "an arbitration proceeding is before a neutral arbitrator instead of a judge and jury, so we are all giving up our right to a trial before a judge and jury.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 20.224
+        },
+        {
+          "text": "arbitration uses a neutral arbitrator instead of a judge or jury, and court review of an arbitration award is very limited.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 19.2586
+        },
+        {
+          "text": "arbitration uses a neutral arbitrator instead of a judge or jury, allows for more limited discovery than in court, and is subject to very limited review by courts.",
+          "categories": [],
+          "contracts": [
+            "Endomondo",
+            "musically"
+          ],
+          "score": 18.5495
+        },
+        {
+          "text": "in any litigation between you and headspace over whether to vacate or enforce an arbitration award, you and headspace waive all rights to a jury trial, and elect instead to have the dispute be resolved by a judge.",
+          "categories": [],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 17.9026
+        },
+        {
+          "text": "any delinquent or unpaid accounts must be settled before oculus will allow you to register again.",
+          "categories": [],
+          "contracts": [
+            "Oculus"
+          ],
+          "score": 15.5405
+        }
+      ],
+      "minilm": [
+        {
+          "text": "you are giving up the right to litigate (or participate in as a party or class member) all disputes in court before a judge or jury.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.5503
+        },
+        {
+          "text": "if we have a problem, let's practice good sportsmanship and resolve the dispute through arbitration.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.543
+        },
+        {
+          "text": "your rights will be determined by a neutral arbitrator, not a judge or jury, and the arbitrator shall determine all issues regarding the arbitrability of the dispute.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.5279
+        },
+        {
+          "text": "instead, all disputes will be resolved before a neutral arbitrator, whose decision will be final except for a limited right of appeal under the faa.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.5257
+        },
+        {
+          "text": "the arbitrator's decision or award in one person's case can only impact the person who brought the claim, not other zynga players, and can not be used to decide other disputes with other players.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.5201
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "arbitration uses a neutral arbitrator instead of a judge or jury, and court review of an arbitration award is very limited.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.8254
+        },
+        {
+          "text": "your rights will be determined by a neutral arbitrator, not a judge or jury, and the arbitrator shall determine all issues regarding the arbitrability of the dispute.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.8236
+        },
+        {
+          "text": "the arbitration will be conducted by a single neutral arbitrator.",
+          "categories": [],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 0.8222
+        },
+        {
+          "text": "an arbitration proceeding is before a neutral arbitrator instead of a judge and jury, so we are all giving up our right to a trial before a judge and jury.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8134
+        },
+        {
+          "text": "instead, all disputes will be resolved before a neutral arbitrator, whose decision will be final except for a limited right of appeal under the faa.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.8133
+        }
+      ]
+    }
+  },
+  "P05": {
+    "query": {
+      "id": "P05",
+      "subset": "dev",
+      "intent": "J",
+      "type": "paraphrase",
+      "query": "Lawsuits can only be brought in the courts of California."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we both agree that all of these claims can only be litigated in the federal or state courts in santa clara county, california, usa, and we each agree to personal jurisdiction in those courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 21.1975
+        },
+        {
+          "text": "you and dropbox agree that any judicial proceeding to resolve claims relating to these terms or the services will be brought in the federal or state courts of san francisco county, california, subject to the mandatory arbitration provisions below.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 16.6508
+        },
+        {
+          "text": "we both agree that all of these claims can only be litigated in dublin, ireland, and we each agree to personal jurisdiction of the courts located in dublin, ireland.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 15.8782
+        },
+        {
+          "text": "in the unlikely event we end up in a legal dispute, we agree to resolve it in california courts (using california law) or dublin, ireland courts (using irish law).",
+          "categories": [
+            "J",
+            "LAW"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 15.8544
+        },
+        {
+          "text": "the exclusive jurisdiction and venue of any ip protection action or, if you timely provide academia.edu with an arbitration opt-out notice, any dispute other than an individual action brought in small claims court, will be the state and federal courts located in the northern district of california and each of the parties hereto waives any objection to jurisdiction and venue in such courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Academia"
+          ],
+          "score": 15.4163
+        }
+      ],
+      "minilm": [
+        {
+          "text": "if, however, that court would lack original jurisdiction over the litigation, then all claims and disputes arising out of or relating to the terms or the use of the products will be litigated exclusively in the superior court of california, county of los angeles.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 0.6339
+        },
+        {
+          "text": "we both agree that all of these claims can only be litigated in the federal or state courts in santa clara county, california, usa, and we each agree to personal jurisdiction in those courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.6254
+        },
+        {
+          "text": "judicial proceedings (other than small claims actions) that are excluded from the arbitration agreement in section 19 must be brought in state or federal court in san francisco, california, unless we both agree to some other location.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.6033
+        },
+        {
+          "text": "these terms and any action related thereto will be governed by the laws of the state of california without regard to its conflict of laws provisions.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Academia",
+            "PokemonGo"
+          ],
+          "score": 0.5865
+        },
+        {
+          "text": "the laws of california, u.s.a., excluding california's conflict of laws rules, will apply to any disputes arising out of or relating to these terms or the services.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Google"
+          ],
+          "score": 0.5721
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "we both agree that all of these claims can only be litigated in the federal or state courts in santa clara county, california, usa, and we each agree to personal jurisdiction in those courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8759
+        },
+        {
+          "text": "all claims arising out of or relating to these terms or the services will be litigated exclusively in the federal or state courts of santa clara county, california, usa, and you and google consent to personal jurisdiction in those courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Google"
+          ],
+          "score": 0.843
+        },
+        {
+          "text": "we both agree that all of these claims can only be litigated in dublin, ireland, and we each agree to personal jurisdiction of the courts located in dublin, ireland.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8411
+        },
+        {
+          "text": "arbitrations have different rules than lawsuits in court.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8386
+        },
+        {
+          "text": "judicial proceedings (other than small claims actions) that are excluded from the arbitration agreement in section 19 must be brought in state or federal court in san francisco, california, unless we both agree to some other location.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.8365
+        }
+      ]
+    }
+  },
+  "P06": {
+    "query": {
+      "id": "P06",
+      "subset": "dev",
+      "intent": "LAW",
+      "type": "paraphrase",
+      "query": "The rules of England decide how this deal is interpreted."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we operate this website from england and make no representation or warranty that the information contained herein is appropriate or available for use in other locations including england and wales.",
+          "categories": [],
+          "contracts": [
+            "Betterpoints_UK"
+          ],
+          "score": 13.3174
+        },
+        {
+          "text": "14.4 if any court of law, having the jurisdiction to decide on this matter, rules that any provision of these terms is invalid, then that provision will be removed from the terms without affecting the rest of the terms.",
+          "categories": [],
+          "contracts": [
+            "YouTube"
+          ],
+          "score": 12.9655
+        },
+        {
+          "text": "the federal arbitration act (including its procedural provisions) is the law that will be applied to determine whether section 17 (agreement to arbitrate and class action waiver) can be enforced and how it should be interpreted.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 12.6873
+        },
+        {
+          "text": "zynga keeps records of transactions in order to deal with any future questions about that transaction.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 11.7824
+        },
+        {
+          "text": "betterpoints.uk is the trading name of betterpoints limited registered in england and wales no: 7356214.",
+          "categories": [],
+          "contracts": [
+            "Betterpoints_UK"
+          ],
+          "score": 11.5906
+        }
+      ],
+      "minilm": [
+        {
+          "text": "the laws of england and wales govern these terms and any claims and disputes (whether contractual or otherwise) arising out of or relating to these terms or their subject matter.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.6112
+        },
+        {
+          "text": "these terms of use and any dispute or claim arising out of or in connection with them or their subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with the law of england and wales.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.5495
+        },
+        {
+          "text": "the courts in some countries may not apply the laws of england and wales to some disputes related to these terms.",
+          "categories": [],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.5142
+        },
+        {
+          "text": "you irrevocably agree that the courts of england and wales shall have exclusive jurisdiction to resolve any dispute or claim of whatever nature arising out of or relating to this policy and consent or otherwise to the use of your personal data, and that the laws of england and wales shall govern such dispute or claim.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Betterpoints_UK"
+          ],
+          "score": 0.4917
+        },
+        {
+          "text": "the english courts will have jurisdiction over any claim arising from, or related to, any use of our services.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.4825
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "the courts in some countries may not apply the laws of england and wales to some disputes related to these terms.",
+          "categories": [],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.7619
+        },
+        {
+          "text": "21.3 if you reside outside of the united states and china, these terms will be interpreted in accordance with irish law.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.7535
+        },
+        {
+          "text": "if a court or arbitrator holds that we can't enforce a part of these terms as written, we may replace those terms with similar terms to the extent enforceable under the relevant law, but the rest of these terms won't change.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.7476
+        },
+        {
+          "text": "21.2 if you reside in china these terms will be interpreted in accordance with the laws of china (\" china laws \").",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.7373
+        },
+        {
+          "text": "this eula will be governed by the laws of finland without reference to its choice of law rules.",
+          "categories": [
+            "LAW"
+          ],
+          "contracts": [
+            "Rovio"
+          ],
+          "score": 0.7355
+        }
+      ]
+    }
+  },
+  "P07": {
+    "query": {
+      "id": "P07",
+      "subset": "dev",
+      "intent": "CR",
+      "type": "vocabulary substitution",
+      "query": "We may take down anything you upload if we think it is inappropriate."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we do our best to keep the community safe and secure (athletes respecting the community guidelines helps), but you still might run into bad stuff before we have a chance to take it down.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 19.2104
+        },
+        {
+          "text": "please keep in mind that when you make something publicly available on the internet, it becomes practically impossible to take down all copies of it in the future.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 16.4591
+        },
+        {
+          "text": "if we find that any shared content in your account violates our terms of service (including by violating another person's intellectual property or privacy rights), we reserve the right to un-share or take down such content.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Evernote"
+          ],
+          "score": 16.4232
+        },
+        {
+          "text": "while we're not required to do so, we may access, review, screen, and delete your content at any time and for any reason, including if we think your content violates these terms.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 16.2204
+        },
+        {
+          "text": "notice and take-down policy for illegal content",
+          "categories": [],
+          "contracts": [
+            "TripAdvisor"
+          ],
+          "score": 16.1162
+        }
+      ],
+      "minilm": [
+        {
+          "text": "\u2022 post, list or upload content or items in inappropriate categories or areas on our sites;",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.5902
+        },
+        {
+          "text": "we are not responsible for any offensive, inappropriate, obscene, unlawful or otherwise objectionable content or information you may encounter on facebook.",
+          "categories": [],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 0.5882
+        },
+        {
+          "text": "you may not post violent, nude, partially nude, discriminatory, unlawful, infringing, hateful, pornographic or sexually suggestive photos or other content via the service.",
+          "categories": [],
+          "contracts": [
+            "Instagram"
+          ],
+          "score": 0.581
+        },
+        {
+          "text": "we have the right at our sole discretion to remove any content that, we feel in our judgment does not comply with this user agreement, along with any content that we feel is otherwise offensive, harmful, objectionable, inaccurate, or violates any 3rd party copyrights or trademarks.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Atlas"
+          ],
+          "score": 0.5697
+        },
+        {
+          "text": "you may not use our site or our service in any way that breaches any applicable local, national or international law or regulation or to send, knowingly receive, upload, download, use or re-use any material which does not comply with our content standards in clause 5 below.",
+          "categories": [],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.5584
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "you can always unfollow a viber public chat if you find it to be unsuitable for you in any way.",
+          "categories": [],
+          "contracts": [
+            "Viber"
+          ],
+          "score": 0.8668
+        },
+        {
+          "text": "if you don't pay for your paid account on time, we reserve the right to suspend it or reduce your storage to free space levels.",
+          "categories": [
+            "CH",
+            "TER"
+          ],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.8665
+        },
+        {
+          "text": "if we do so, we'll give you reasonable prior notice so that you can export your stuff from our systems.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.861
+        },
+        {
+          "text": "you do not need to specifically inform youtube when you stop using the service.",
+          "categories": [],
+          "contracts": [
+            "YouTube"
+          ],
+          "score": 0.8605
+        },
+        {
+          "text": "deliveroo and the partner restaurant may cancel any order and will tell you once we cancel an order.",
+          "categories": [],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.8583
+        }
+      ]
+    }
+  },
+  "P08": {
+    "query": {
+      "id": "P08",
+      "subset": "dev",
+      "intent": "USE",
+      "type": "paraphrase",
+      "query": "Simply opening the app means you agree to everything written here."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "your mobile phone carrier agrees to do everything microsoft and skype agree to do in section 15.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 13.4213
+        },
+        {
+          "text": "don't believe everything you read on the internet.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 13.0367
+        },
+        {
+          "text": "a. disputes covered -- everything except ip.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 12.255
+        },
+        {
+          "text": "if you are using our free service, you may simply cease to use the service.",
+          "categories": [],
+          "contracts": [
+            "Viber"
+          ],
+          "score": 11.8713
+        },
+        {
+          "text": "2.2 you can accept the terms by simply using the service.",
+          "categories": [],
+          "contracts": [
+            "YouTube"
+          ],
+          "score": 11.7582
+        }
+      ],
+      "minilm": [
+        {
+          "text": "if you accessed or downloaded the app from any app store or distribution platform (like the apple store, google play, or amazon appstore) (each, an \" app provider \"), then you acknowledge and agree that:",
+          "categories": [],
+          "contracts": [
+            "PokemonGo"
+          ],
+          "score": 0.7012
+        },
+        {
+          "text": "if you have downloaded the app from the apple, inc. (\" apple \") app store or if you are using the app on an ios device, you acknowledge that you have read, understood, and agree to the following notice regarding apple.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 0.6925
+        },
+        {
+          "text": "and if you are using the apps on an ios-based device, you agree to and acknowledge the \" notice regarding apple, \" below.",
+          "categories": [],
+          "contracts": [
+            "musically"
+          ],
+          "score": 0.665
+        },
+        {
+          "text": "your use of any app must comply with the app store terms of service.",
+          "categories": [],
+          "contracts": [
+            "Duolingo"
+          ],
+          "score": 0.5992
+        },
+        {
+          "text": "if you download our applications from a third-party app store (the \" app provider \"), you acknowledge and agree that:",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.5892
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "if you pay for an evernote subscription, you will be asked to agree to the commercial terms.",
+          "categories": [],
+          "contracts": [
+            "Evernote"
+          ],
+          "score": 0.8655
+        },
+        {
+          "text": "in order to use tinder, you may sign in using your facebook login.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.8636
+        },
+        {
+          "text": "you will be taken to the sign in page, where you can select \" forgot password \" to create a new password.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.8608
+        },
+        {
+          "text": "by accessing the services you have also agreed to our privacy policy statement.",
+          "categories": [],
+          "contracts": [
+            "Betterpoints_UK"
+          ],
+          "score": 0.8537
+        },
+        {
+          "text": "effective: october 30, 2017, unless you agree to these terms sooner, like when you create an account or pair your device.",
+          "categories": [],
+          "contracts": [
+            "Fitbit"
+          ],
+          "score": 0.8521
+        }
+      ]
+    }
+  },
+  "P09": {
+    "query": {
+      "id": "P09",
+      "subset": "dev",
+      "intent": "CR (negated)",
+      "type": "negation",
+      "query": "We will never remove your posts without notifying you first."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we may perform these updates remotely including to zynga software residing on your computer or mobile device, without notifying you.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 14.9831
+        },
+        {
+          "text": "we will get your consent if we want to give third parties the right to publish your posts beyond the service.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 14.6831
+        },
+        {
+          "text": "you may never use another's account without permission.",
+          "categories": [],
+          "contracts": [
+            "Crowdtangle"
+          ],
+          "score": 14.4211
+        },
+        {
+          "text": "you will not transfer your account (including any page or application you administer) to anyone without first getting our written permission.",
+          "categories": [],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 13.2164
+        },
+        {
+          "text": "you shall never use another user's account without such other user's prior express permission.",
+          "categories": [],
+          "contracts": [
+            "Vivino"
+          ],
+          "score": 12.4629
+        }
+      ],
+      "minilm": [
+        {
+          "text": "upon any such suspension, deactivation, or termination, we may delete or remove your content and other information related to your account.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Fitbit"
+          ],
+          "score": 0.5764
+        },
+        {
+          "text": "we are not obligated to publish any information or content on our service and can remove it in our sole discretion, with or without notice.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.5399
+        },
+        {
+          "text": "when you delete your user submissions, they will be removed from the service.",
+          "categories": [],
+          "contracts": [
+            "Vivino"
+          ],
+          "score": 0.5304
+        },
+        {
+          "text": "if you post content that we choose to remove, you hereby consent to such removal, and consent to waive any claim against us.",
+          "categories": [],
+          "contracts": [
+            "Atlas"
+          ],
+          "score": 0.5293
+        },
+        {
+          "text": "we are not responsible for any delay or failure in removing such content.",
+          "categories": [],
+          "contracts": [
+            "Atlas"
+          ],
+          "score": 0.5229
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "you may be able to cancel your order once we notify you.",
+          "categories": [],
+          "contracts": [
+            "Deliveroo"
+          ],
+          "score": 0.8701
+        },
+        {
+          "text": "we will notify you by email or at the next time you attempt to access your account.",
+          "categories": [],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 0.8667
+        },
+        {
+          "text": "we will notify you at least 30 days before these new terms of use apply to you.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.8653
+        },
+        {
+          "text": "we will also provide you with instructions on how you may cancel the services.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8618
+        },
+        {
+          "text": "we will provide you 30 days ' notice by posting the amended terms.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.8615
+        }
+      ]
+    }
+  },
+  "P10": {
+    "query": {
+      "id": "P10",
+      "subset": "dev",
+      "intent": "LTD (conditional)",
+      "type": "negation/condition",
+      "query": "If you are a consumer in the EU, nothing here limits your statutory rights."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "if you are a resident of new zealand: notwithstanding anything in these terms to the contrary, nothing in these terms limits or excludes our liability or your rights if you are a consumer for the purposes of the consumer guarantees act 1993, or the fair trading act 1986.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 25.8059
+        },
+        {
+          "text": "12.1 nothing in the terms shall affect any statutory rights that you are always entitled to as a consumer and that you can not contractually agree to alter or waive.",
+          "categories": [],
+          "contracts": [
+            "YouTube"
+          ],
+          "score": 23.5211
+        },
+        {
+          "text": "this does not affect your statutory rights as a consumer.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 22.5161
+        },
+        {
+          "text": "nothing in these terms shall affect your statutory rights to reject physical goods that, when received by you, are damaged or defective.",
+          "categories": [],
+          "contracts": [
+            "Oculus"
+          ],
+          "score": 20.88
+        },
+        {
+          "text": "if you are a resident of south korea: notwithstanding anything in these terms to the contrary, nothing in these terms limits your rights to bring an action against under armour in the local courts of your place of domicile.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 20.4466
+        }
+      ],
+      "minilm": [
+        {
+          "text": "this does not affect your statutory rights as a consumer.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 0.7097
+        },
+        {
+          "text": "these terms will not limit any consumer protection rights that you may be entitled to under the mandatory laws of your country of residence.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.6807
+        },
+        {
+          "text": "the rights granted herein are subject to your compliance with this eula.",
+          "categories": [],
+          "contracts": [
+            "Rovio"
+          ],
+          "score": 0.6784
+        },
+        {
+          "text": "however, some countries (including those in the european union) have laws that require agreements to be governed by the local laws of the consumer's country.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.674
+        },
+        {
+          "text": "in certain jurisdictions, you may have legal rights as a consumer, and our terms are not intended to limit such consumer legal rights that may not be waived by contract.",
+          "categories": [],
+          "contracts": [
+            "Masquerade",
+            "WhatsApp"
+          ],
+          "score": 0.6732
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "this does not affect your statutory rights as a consumer.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 0.8829
+        },
+        {
+          "text": "if you live in the european union, you have certain rights to withdraw from online purchases.",
+          "categories": [],
+          "contracts": [
+            "PokemonGo"
+          ],
+          "score": 0.8822
+        },
+        {
+          "text": "if you reside in the european union, you acknowledge that you will therefore no longer have the right to cancel under the eu's consumer rights directive (as implemented by the law of the country where you are located) once we start to supply the virtual item.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8812
+        },
+        {
+          "text": "the choice of law does not impact your rights as a consumer according to the consumer protection regulations of your country of residence.",
+          "categories": [],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.8692
+        },
+        {
+          "text": "these terms will not limit any consumer protection rights that you may be entitled to under the mandatory laws of your country of residence.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.8687
+        }
+      ]
+    }
+  }
+}

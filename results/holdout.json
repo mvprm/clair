@@ -1,0 +1,1047 @@
+{
+  "phase": "holdout",
+  "run_at": "2026-10-16T17:50:08+00:00",
+  "split_seed": 20261016,
+  "contracts": [
+    "Airbnb",
+    "Amazon",
+    "Betterpoints_UK",
+    "Crowdtangle",
+    "Deliveroo",
+    "Dropbox",
+    "Endomondo",
+    "Evernote",
+    "Facebook",
+    "Fitbit",
+    "Google",
+    "LindenLab",
+    "LinkedIn",
+    "Masquerade",
+    "Microsoft",
+    "Nintendo",
+    "Oculus",
+    "PokemonGo",
+    "Skyscanner",
+    "TripAdvisor",
+    "Twitter",
+    "Uber",
+    "Viber",
+    "Yahoo",
+    "musically"
+  ],
+  "query_categories": {
+    "USE": 60,
+    "A": 22,
+    "LTD": 144,
+    "CH": 90,
+    "CR": 68,
+    "TER": 123,
+    "LAW": 35,
+    "J": 37
+  },
+  "summaries": {
+    "bm25": {
+      "n_queries": 519,
+      "ndcg@10": 0.6193416603939896,
+      "p@5": 0.6315992292870906,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.5328949711842051
+        },
+        "CH": {
+          "n": 90,
+          "ndcg@10": 0.5807300331266562
+        },
+        "CR": {
+          "n": 68,
+          "ndcg@10": 0.5817248404354723
+        },
+        "J": {
+          "n": 37,
+          "ndcg@10": 0.845695291053234
+        },
+        "LAW": {
+          "n": 35,
+          "ndcg@10": 0.7855397641683137
+        },
+        "LTD": {
+          "n": 144,
+          "ndcg@10": 0.6099049139314867
+        },
+        "TER": {
+          "n": 123,
+          "ndcg@10": 0.6228231539580785
+        },
+        "USE": {
+          "n": 60,
+          "ndcg@10": 0.6306076823199434
+        }
+      },
+      "ndcg@10_by_contract": {
+        "Airbnb": 0.6726628770184082,
+        "Amazon": 0.5305980040903557,
+        "Betterpoints_UK": 0.6313941644915537,
+        "Crowdtangle": 0.7251789942646577,
+        "Deliveroo": 0.6568021769622134,
+        "Dropbox": 0.6958252762481758,
+        "Endomondo": 0.6378135128579896,
+        "Evernote": 0.6143817095993432,
+        "Facebook": 0.6907715264826423,
+        "Fitbit": 0.7402050896060326,
+        "Google": 0.6126318742978829,
+        "LindenLab": 0.551199177731895,
+        "LinkedIn": 0.526565915754821,
+        "Masquerade": 0.8299187962745069,
+        "Microsoft": 0.4504492886882698,
+        "Nintendo": 0.48854531371879867,
+        "Oculus": 0.5262423379600184,
+        "PokemonGo": 0.6455090828346249,
+        "Skyscanner": 0.52782364030182,
+        "TripAdvisor": 0.6476189869974157,
+        "Twitter": 0.6704006266904357,
+        "Uber": 0.7209630001922679,
+        "Viber": 0.5727447150530404,
+        "Yahoo": 0.6698708382764492,
+        "musically": 0.6576940471123722
+      }
+    },
+    "minilm": {
+      "n_queries": 519,
+      "ndcg@10": 0.5221424937856609,
+      "p@5": 0.54373795761079,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.37220223092301025
+        },
+        "CH": {
+          "n": 90,
+          "ndcg@10": 0.4337322202662755
+        },
+        "CR": {
+          "n": 68,
+          "ndcg@10": 0.5368903835307932
+        },
+        "J": {
+          "n": 37,
+          "ndcg@10": 0.7041551411200789
+        },
+        "LAW": {
+          "n": 35,
+          "ndcg@10": 0.5626142704581116
+        },
+        "LTD": {
+          "n": 144,
+          "ndcg@10": 0.525343969716311
+        },
+        "TER": {
+          "n": 123,
+          "ndcg@10": 0.5967337463204746
+        },
+        "USE": {
+          "n": 60,
+          "ndcg@10": 0.4884042007388559
+        }
+      },
+      "ndcg@10_by_contract": {
+        "Airbnb": 0.5303418339670187,
+        "Amazon": 0.4709053314473522,
+        "Betterpoints_UK": 0.5720537988343989,
+        "Crowdtangle": 0.6487000750198793,
+        "Deliveroo": 0.5329440343825909,
+        "Dropbox": 0.6449547532218154,
+        "Endomondo": 0.48492225582199566,
+        "Evernote": 0.5029478875804242,
+        "Facebook": 0.5272623083314432,
+        "Fitbit": 0.5689349742511569,
+        "Google": 0.5788378968069802,
+        "LindenLab": 0.4921227754596804,
+        "LinkedIn": 0.4687309008352914,
+        "Masquerade": 0.7136904236847228,
+        "Microsoft": 0.3631652870696355,
+        "Nintendo": 0.37253729071399116,
+        "Oculus": 0.4885869228930645,
+        "PokemonGo": 0.5562818184724312,
+        "Skyscanner": 0.3357228786523975,
+        "TripAdvisor": 0.5686607332099071,
+        "Twitter": 0.4960244399040686,
+        "Uber": 0.5358535256956782,
+        "Viber": 0.4764743447658809,
+        "Yahoo": 0.6184047474581008,
+        "musically": 0.6012288638644971
+      }
+    },
+    "contracts_bert": {
+      "n_queries": 519,
+      "ndcg@10": 0.6354745710251761,
+      "p@5": 0.6539499036608862,
+      "ndcg@10_by_category": {
+        "A": {
+          "n": 22,
+          "ndcg@10": 0.5977865917161879
+        },
+        "CH": {
+          "n": 90,
+          "ndcg@10": 0.5409700164125787
+        },
+        "CR": {
+          "n": 68,
+          "ndcg@10": 0.588985139004819
+        },
+        "J": {
+          "n": 37,
+          "ndcg@10": 0.8537553887345591
+        },
+        "LAW": {
+          "n": 35,
+          "ndcg@10": 0.8242448062778859
+        },
+        "LTD": {
+          "n": 144,
+          "ndcg@10": 0.6325541668841613
+        },
+        "TER": {
+          "n": 123,
+          "ndcg@10": 0.6417817709723717
+        },
+        "USE": {
+          "n": 60,
+          "ndcg@10": 0.6822257999798131
+        }
+      },
+      "ndcg@10_by_contract": {
+        "Airbnb": 0.6218235601958844,
+        "Amazon": 0.6915319619512883,
+        "Betterpoints_UK": 0.6093238987010926,
+        "Crowdtangle": 0.6855524170707881,
+        "Deliveroo": 0.5847525960276154,
+        "Dropbox": 0.7897366870981708,
+        "Endomondo": 0.6562367958109608,
+        "Evernote": 0.6118581066938149,
+        "Facebook": 0.6354493126130326,
+        "Fitbit": 0.7394508289933638,
+        "Google": 0.6573814757720791,
+        "LindenLab": 0.6167874139943185,
+        "LinkedIn": 0.5651215211411632,
+        "Masquerade": 0.7862222940386815,
+        "Microsoft": 0.42566034047162876,
+        "Nintendo": 0.6268584400596026,
+        "Oculus": 0.5257369757916143,
+        "PokemonGo": 0.6749531674379086,
+        "Skyscanner": 0.5584124656221113,
+        "TripAdvisor": 0.728820123932807,
+        "Twitter": 0.6841307166391916,
+        "Uber": 0.7589622193871289,
+        "Viber": 0.5701755029595298,
+        "Yahoo": 0.6930768456082973,
+        "musically": 0.6779798196905217
+      }
+    }
+  },
+  "comparisons": {
+    "bm25_vs_minilm": {
+      "ndcg@10_gain": 0.09719916660832872,
+      "query_wins": 325,
+      "query_ties": 34,
+      "query_losses": 160,
+      "contract_win_share": 1.0
+    },
+    "bm25_vs_contracts_bert": {
+      "ndcg@10_gain": -0.016132910631186492,
+      "query_wins": 204,
+      "query_ties": 82,
+      "query_losses": 233,
+      "contract_win_share": 0.44
+    },
+    "minilm_vs_bm25": {
+      "ndcg@10_gain": -0.09719916660832872,
+      "query_wins": 160,
+      "query_ties": 34,
+      "query_losses": 325,
+      "contract_win_share": 0.0
+    },
+    "minilm_vs_contracts_bert": {
+      "ndcg@10_gain": -0.11333207723951522,
+      "query_wins": 142,
+      "query_ties": 32,
+      "query_losses": 345,
+      "contract_win_share": 0.0
+    },
+    "contracts_bert_vs_bm25": {
+      "ndcg@10_gain": 0.016132910631186492,
+      "query_wins": 233,
+      "query_ties": 82,
+      "query_losses": 204,
+      "contract_win_share": 0.56
+    },
+    "contracts_bert_vs_minilm": {
+      "ndcg@10_gain": 0.11333207723951522,
+      "query_wins": 345,
+      "query_ties": 32,
+      "query_losses": 142,
+      "contract_win_share": 1.0
+    }
+  },
+  "costs": {
+    "bm25": {
+      "latency_ms_median": 1.5382000055979006,
+      "latency_ms_p95": 2.2819249963504262,
+      "model_mb": 0.0,
+      "index_mb": 1.71196,
+      "n_parameters_m": 0.0
+    },
+    "minilm": {
+      "latency_ms_median": 28.328950007562526,
+      "latency_ms_p95": 56.87467500174532,
+      "model_mb": 91.614939,
+      "index_mb": 14.18048,
+      "n_parameters_m": 22.713216
+    },
+    "contracts_bert": {
+      "latency_ms_median": 107.54520000045886,
+      "latency_ms_p95": 255.71953499602373,
+      "model_mb": 440.709205,
+      "index_mb": 28.360832,
+      "n_parameters_m": 109.48224
+    }
+  },
+  "failures": {
+    "bm25_zero_p@5": {
+      "count": 44,
+      "examples": [
+        {
+          "query": "15.5 in addition, airbnb may take any of the following measures (i) to comply with applicable law, or the order or request of a court, law enforcement or other administrative agency or governmental body, or if (ii) you have breached these terms, the payments terms, our policies or standards, applicable laws, regulations, or third party rights, (iii) you have provided inaccurate, fraudulent, outdated or incomplete information during the airbnb account registration, listing process or thereafter, (iv) you and/or your listings or host services at any time fail to meet any applicable quality or eligibility criteria, (v) you have repeatedly received poor ratings or reviews or airbnb otherwise becomes aware of or has received complaints about your performance or conduct, (vi) you have repeatedly cancelled confirmed bookings or failed to respond to booking requests without a valid reason, or (vii) airbnb believes in good faith that such action is reasonably necessary to protect the personal safety or property of airbnb, its members, or third parties, or to prevent fraud or other illegal activity:",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.218,
+          "top3": [
+            {
+              "text": "you agree that tinder may access, preserve and disclose your account information and content if required to do so by law or in a good faith belief that such access, preservation or disclosure is reasonably necessary, such as to: (i) comply with legal process; (ii) enforce this agreement; (iii) respond to claims that any content violates the rights of third parties; (iv) respond to your requests for customer service; or (v) protect the rights, property or personal safety of the company or any other person.",
+              "categories": []
+            },
+            {
+              "text": "vivino also reserves the right to access, read, preserve, and disclose any information as vivino reasonably believes is necessary to (i) satisfy any applicable law, regulation, legal process or governmental request, (ii) enforce these terms of use, including investigation of potential violations hereof, (iii) detect, prevent, or otherwise address fraud, security or technical issues, (iv) respond to user support requests, or (v) protect the rights, property or safety of vivino, its users and the public.",
+              "categories": []
+            },
+            {
+              "text": "you acknowledge, consent and agree that yahoo may access, preserve and disclose your account information and content if required to do so by law or in a good faith belief that such access preservation or disclosure is reasonably necessary to: (i) comply with legal process; (ii) enforce the tos; (iii) respond to claims that any content violates the rights of third parties; (iv) respond to your requests for customer service; or (v) protect the rights, property or personal safety of yahoo, its users and the public.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "the licenses granted by amazon terminate if you do not comply with these conditions of use or any service terms.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.078,
+          "top3": [
+            {
+              "text": "all licenses granted by linden lab to use the service, including any virtual tender will automatically terminate.",
+              "categories": []
+            },
+            {
+              "text": "if you do not accept these terms and conditions in full please do not use our service.",
+              "categories": []
+            },
+            {
+              "text": "if you do not agree to abide by these terms and conditions, you are not authorized to use, access or participate in the service.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "your right to use the service is subject to any limitations, conditions and restrictions established by us from time to time, in our sole discretion.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.137,
+          "top3": [
+            {
+              "text": "we reserve the right, in our sole discretion, to change these terms of use (\" updated terms \") from time to time.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "we reserve the right to set storage limits for memories, and we may change these limits from time to time in our sole discretion.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "we may change what you can use to pay from time to time, at our sole discretion.",
+              "categories": [
+                "CH"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "notification of changes in this agreement will be posted on the service or sent via electronic mail, as we may determine in our sole discretion.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.078,
+          "top3": [
+            {
+              "text": "in our sole discretion, we may assign this user agreement, and in such event, we will post notice on www.ebay.com.",
+              "categories": []
+            },
+            {
+              "text": "notice will be deemed received and properly served immediately when posted on the products or when an e-mail or other electronic communication is sent.",
+              "categories": []
+            },
+            {
+              "text": "(h) we reserve the right, in our sole discretion, to discontinue the provision of your electronic communications, or to terminate or change the terms and conditions on which we provide electronic communications.",
+              "categories": [
+                "TER"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "minilm_zero_p@5": {
+      "count": 62,
+      "examples": [
+        {
+          "query": "21.2 if you reside in china these terms will be interpreted in accordance with the laws of china (\" china laws \").",
+          "categories": [
+            "LAW"
+          ],
+          "ndcg@10": 0.073,
+          "top3": [
+            {
+              "text": "please note that section 16 contains certain changes to the general terms for users outside the united states.",
+              "categories": []
+            },
+            {
+              "text": "these terms apply to you if you live outside the united states or if you are using the services on behalf of a business located outside the united states.",
+              "categories": []
+            },
+            {
+              "text": "18.6 you may not assign these terms or any rights or obligations contained in them.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "by using amazon services, you agree to these conditions.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "we would not be able to provide the services to you on an economically reasonable basis without these warranty disclaimers, releases, and limitations of liability.",
+              "categories": []
+            },
+            {
+              "text": "please check the (reservation) details of your product or service of choice thoroughly for any such conditions prior to making your reservation.",
+              "categories": []
+            },
+            {
+              "text": "by using the services, you agree that you will not:",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "by using any amazon service, you agree that the federal arbitration act, applicable federal law, and the laws of the state of washington, without regard to principles of conflict of laws, will govern these conditions of use and any dispute of any sort that might arise between you and amazon.",
+          "categories": [
+            "LAW",
+            "USE"
+          ],
+          "ndcg@10": 0.064,
+          "top3": [
+            {
+              "text": "if you reside in the united states or are otherwise subject to the us federal arbitration act, you and evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors ' intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+              "categories": [
+                "A"
+              ]
+            },
+            {
+              "text": "except where prohibited, you and we agree to submit to the personal and exclusive arbitration of disputes relating to your general use of the services under the rules of the american arbitration association.",
+              "categories": [
+                "A"
+              ]
+            },
+            {
+              "text": "if you live in (or, if a business, your principal place of business is in) the united states, the laws of the state where you live govern all claims, regardless of conflict of laws principles, except that the federal arbitration act governs all provisions relating to arbitration.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "when you (\" you \") sign up with betterpoints.uk you agree to all of the terms and conditions of this agreement (\" agreement \").",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "the most recent version of this agreement will be posted on the services under settings and also on gotinder.com, and you should regularly check for the most recent version.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "this agreement includes both the terms above and the following sections, which you may jump to directly by selecting the appropriate link below.",
+              "categories": []
+            },
+            {
+              "text": "this website is offered to you conditioned upon your acceptance without modification of any/all the terms, conditions, and notices set forth below (collectively, the \" agreement \").",
+              "categories": []
+            }
+          ]
+        }
+      ]
+    },
+    "contracts_bert_zero_p@5": {
+      "count": 41,
+      "examples": [
+        {
+          "query": "refuse to surface, delete or delay any listings, ratings, reviews, or other member content;",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "for purposes of these terms of use, the term \" content \" includes, without limitation, prices, any location information, wine spottings, videos, comments, likes, ratings, information and data generated, provided, or otherwise made accessible by vivino on or through the service.",
+              "categories": []
+            },
+            {
+              "text": "\u2022 post, list or upload content or items in inappropriate categories or areas on our sites;",
+              "categories": []
+            },
+            {
+              "text": "if you intend to create or join any service, receive or request any news, messages, alerts or other information from the yahoo services concerning companies, stock quotes, investments or securities, please read the above sections 19 and 20 again.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "limit your access to or use of the airbnb platform;",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "spotify has no responsibility for your choices to post material on the service.",
+              "categories": []
+            },
+            {
+              "text": "you will not be entitled to claim damages for such suspension or limitation of the use of any software, product or skype website.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "your right to make use of our service and any material or other content appearing on it is subject to your compliance with these terms.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "the licenses granted by amazon terminate if you do not comply with these conditions of use or any service terms.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "if you do not agree to be bound by all of these terms of use, do not access or use the service.",
+              "categories": []
+            },
+            {
+              "text": "if you do not agree with the terms and conditions in this agreement, you may not install, access or use the services.",
+              "categories": []
+            },
+            {
+              "text": "if you do not agree with any of the amended terms, then you must avoid any further use of the services.",
+              "categories": []
+            }
+          ]
+        },
+        {
+          "query": "crowdtangle may change these terms of service, as described above, notwithstanding any provision to the contrary in any agreement between you and crowdtangle.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "these terms do not alter in any way the terms or conditions of any other agreement that you may have with oculus for products, services or otherwise.",
+              "categories": []
+            },
+            {
+              "text": "in connection with your use of the services, you may be asked to consent to policies or terms and conditions in addition to this agreement.",
+              "categories": []
+            },
+            {
+              "text": "virtual items do not incur fees for non-use, however, the license granted to you in virtual items will terminate in accordance with the terms of this agreement, when tinder ceases providing the service or your account is otherwise closed or terminated.",
+              "categories": [
+                "CR"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "minilm_worst_vs_bm25": [
+      {
+        "dense": {
+          "query": "by using amazon services, you agree to these conditions.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.0,
+          "top3": [
+            {
+              "text": "we would not be able to provide the services to you on an economically reasonable basis without these warranty disclaimers, releases, and limitations of liability.",
+              "categories": []
+            },
+            {
+              "text": "please check the (reservation) details of your product or service of choice thoroughly for any such conditions prior to making your reservation.",
+              "categories": []
+            },
+            {
+              "text": "by using the services, you agree that you will not:",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "by using amazon services, you agree to these conditions.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 1.0,
+          "top3": [
+            {
+              "text": "by using our services, you agree to be bound by these terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "by using the services you agree to be bound by these terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "by using or accessing the services, you agree to become bound by all the terms and conditions of this agreement.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "if you are a resident of canada: notwithstanding anything to the contrary herein, with respect to any purchase using a visa credit card at under armour's canada website, these terms shall be governed by and construed in accordance with canadian law, without regard to its conflict of law principles.",
+          "categories": [
+            "LAW"
+          ],
+          "ndcg@10": 0.069,
+          "top3": [
+            {
+              "text": "these terms will not limit any consumer protection rights that you may be entitled to under the mandatory laws of your country of residence.",
+              "categories": []
+            },
+            {
+              "text": "for the avoidance of doubts, this does not affect the applicability of mandatory statutory laws such as consumer protection laws of your country of residence.",
+              "categories": []
+            },
+            {
+              "text": "without limiting the foregoing, niantic, tpc, and tpci explicitly disclaim any warranties of merchantability, fitness for a particular purpose, quiet enjoyment, or non-infringement, and any warranties arising out of course of dealing or usage of trade.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "if you are a resident of canada: notwithstanding anything to the contrary herein, with respect to any purchase using a visa credit card at under armour's canada website, these terms shall be governed by and construed in accordance with canadian law, without regard to its conflict of law principles.",
+          "categories": [
+            "LAW"
+          ],
+          "ndcg@10": 1.0,
+          "top3": [
+            {
+              "text": "governing law: except as otherwise required by applicable law, the terms of service and the resolution of any disputes shall be governed by and construed in accordance with the laws of the state of california without regard to its conflict of laws principles.",
+              "categories": [
+                "LAW"
+              ]
+            },
+            {
+              "text": "if you are a resident of the united states, these terms of service and any dispute arising out of or related to it or privacy policy or the service shall be governed in all respects by california law, without regard to conflict of law provisions.",
+              "categories": [
+                "LAW"
+              ]
+            },
+            {
+              "text": "if you are a resident of the united states or canada, these terms and the relationship between you and evernote (including any dispute) shall be governed in all respects by the laws of the state of california, united states of america, as they apply to agreements entered into and to be performed entirely within california between california residents, without regard to its conflict of law provisions.",
+              "categories": [
+                "LAW"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "minilm_best_vs_bm25": [
+      {
+        "dense": {
+          "query": "immediate, temporary or permanent withdrawal of your right to use our service;",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.867,
+          "top3": [
+            {
+              "text": "we reserve the right to suspend or terminate your access to the services with notice to you if: (a) you're in breach of these terms, (b) you're using the services in a manner that would cause a real risk of harm or loss to us or other users, or (c) you don't have a paid account and haven't accessed our services for 12 consecutive months.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "we reserve the right to refuse service to anyone, and can monitor, terminate or suspend our services or your account at any time.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "we reserve the right to modify or terminate the service or your access to the service for any reason, without notice, at any time, and without liability to you.",
+              "categories": [
+                "CH",
+                "TER"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "immediate, temporary or permanent withdrawal of your right to use our service;",
+          "categories": [
+            "CR",
+            "TER"
+          ],
+          "ndcg@10": 0.164,
+          "top3": [
+            {
+              "text": "you agree that (a) purchase of virtual money involves immediate download of such content; and (b) you lose your right of withdrawal once your purchase is complete.",
+              "categories": []
+            },
+            {
+              "text": "any changes which youtube may make to the service, or for any permanent or temporary cessation in the provision of the service (or any features within the service); iii.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "however, please note that once you download virtual money from us, your right of withdrawal ends.",
+              "categories": []
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "if these terms are amended, we shall display the revised terms and conditions on or via the skyscanner services and/or skyscanner platforms and you will be deemed to have accepted any amendments if you continue using the skyscanner services and/or skyscanner platforms after the amendments are displayed.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.779,
+          "top3": [
+            {
+              "text": "your continued access or use of our services constitutes your acceptance of the amended terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "you understand and agree that your express acceptance of the terms or your use of the software, products and/or skype websites after the date of publication shall constitute your agreement to the updated terms.",
+              "categories": [
+                "USE"
+              ]
+            },
+            {
+              "text": "any continued use by you of the services following publication or notification of revised terms shall constitute your acceptance to the revised terms.",
+              "categories": [
+                "USE"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "if these terms are amended, we shall display the revised terms and conditions on or via the skyscanner services and/or skyscanner platforms and you will be deemed to have accepted any amendments if you continue using the skyscanner services and/or skyscanner platforms after the amendments are displayed.",
+          "categories": [
+            "USE"
+          ],
+          "ndcg@10": 0.073,
+          "top3": [
+            {
+              "text": "if we do this, we will post a notice that we have made changes to these terms and conditions on the websites for at least 7 days after the changes are posted and will indicate at the bottom of the terms and conditions the date these terms were last revised.",
+              "categories": []
+            },
+            {
+              "text": "we will notify you of amendments to this agreement to arbitrate by posting the amended terms on www.ebay.com at least 30 days before the effective date of the amendments and by providing notice through the ebay message center and/or by email.",
+              "categories": []
+            },
+            {
+              "text": "amendments will be effective upon uber's posting of such updated terms at this location or the amended policies or supplemental terms on the applicable service.",
+              "categories": []
+            }
+          ]
+        }
+      }
+    ],
+    "contracts_bert_worst_vs_bm25": [
+      {
+        "dense": {
+          "query": "we aim to update our site and our service regularly, and may change the content at any time.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.224,
+          "top3": [
+            {
+              "text": "we will notify our members of material changes to these terms and conditions by either sending a notice to the email address provided to us at registration or by placing a notice on our website.",
+              "categories": []
+            },
+            {
+              "text": "we reserve the right at any time to change and update our pricing and inventory of virtual money and virtual goods.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "we can edit or remove your content from our products and services at any time for any reason.",
+              "categories": [
+                "CR"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "we aim to update our site and our service regularly, and may change the content at any time.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.89,
+          "top3": [
+            {
+              "text": "we reserve the right at any time to change and update our pricing and inventory of virtual money and virtual goods.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "we may discontinue or change the service or its availability to you at any time and you may stop using the service at any time.",
+              "categories": [
+                "CH",
+                "TER"
+              ]
+            },
+            {
+              "text": "because our services evolve over time, we may change or discontinue all or any part of the services at any time and without notice.",
+              "categories": [
+                "TER"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "you understand and agree that the company may change this eula at any time without prior notice; provided that the company will endeavor to provide you with prior notice of any material changes that may apply to you, including through the posting of a revised eula that you may be required to accept in order to continue using the service.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.22,
+          "top3": [
+            {
+              "text": "we may change or otherwise modify the agreement in the future in accordance with the terms and conditions herein, and you understand and agree that your continued access or use of this website after such change signifies your acceptance of the updated or modified agreement.",
+              "categories": [
+                "CH",
+                "USE"
+              ]
+            },
+            {
+              "text": "you understand and acknowledge that the services may be unavailable from time to time and that truecaller will not be liable for your inability to use the services for whatever reason.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "further, notwithstanding anything in these terms to the contrary, any modification to these terms will be announced on the website prior to the effective date thereof; provided if you do not express intent to refuse such modification or change after a reasonable period of time following such announcement, it is deemed that you have consented to such modification or change.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "you understand and agree that the company may change this eula at any time without prior notice; provided that the company will endeavor to provide you with prior notice of any material changes that may apply to you, including through the posting of a revised eula that you may be required to accept in order to continue using the service.",
+          "categories": [
+            "CH"
+          ],
+          "ndcg@10": 0.848,
+          "top3": [
+            {
+              "text": "you acknowledge and agree that the form and nature of the service which youtube provides may change from time to time without prior notice to you.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "we may change our seller fees from time to time by posting the changes on the ebay site 14 days in advance, but with no advance notice required for temporary promotions or any changes that result in the reduction of fees.",
+              "categories": [
+                "CH"
+              ]
+            },
+            {
+              "text": "9gag, inc may change its prices at any time but will provide you reasonable notice of any such changes by posting the new prices on the site and by sending you email notification.",
+              "categories": [
+                "CH"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "contracts_bert_best_vs_bm25": [
+      {
+        "dense": {
+          "query": "we won't provide notice before termination where: (a) you're in material breach of these terms, (b) doing so would cause us legal liability or compromise our ability to provide the services to our other users, or (c) we're prohibited from doing so by law.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.745,
+          "top3": [
+            {
+              "text": "we may suspend or terminate your account or cease providing you with all or part of the services at any time for any or no reason, including, but not limited to, if we reasonably believe: (i) you have violated these terms or the twitter rules, (ii) you create risk or possible legal exposure for us; (iii) your account should be removed due to prolonged inactivity; or (iv) our provision of the services to you is no longer commercially viable.",
+              "categories": [
+                "TER"
+              ]
+            },
+            {
+              "text": "if we determine that you are violating the community guidelines or otherwise have breached the terms, we may take actions to address the issue, including, but not limited to, terminating your right to use the services, removing your user-generated content, taking legal action against you (in which case you agree that we may recover reasonable costs and attorneys ' fees) or disclosing information to law enforcement authorities.",
+              "categories": [
+                "CR",
+                "TER"
+              ]
+            },
+            {
+              "text": "some reasons for rejection can include: (a) we are unable to supply you with the service, for example because that item is no longer available or because of an error in the price at the point of sale; (b) you do not live in a country or region from which the services may be purchased; or (c) you order more than the permitted maximum number of services.",
+              "categories": []
+            }
+          ]
+        },
+        "bm25": {
+          "query": "we won't provide notice before termination where: (a) you're in material breach of these terms, (b) doing so would cause us legal liability or compromise our ability to provide the services to our other users, or (c) we're prohibited from doing so by law.",
+          "categories": [
+            "TER"
+          ],
+          "ndcg@10": 0.11,
+          "top3": [
+            {
+              "text": "we work hard to provide a great experience for our athletes, so please respect our intellectual property rights and only use our services the way they're intended to be used.",
+              "categories": []
+            },
+            {
+              "text": "if we make material changes to it, we will provide you notice through our services, or by other means, to provide you the opportunity to review the changes before they become effective.",
+              "categories": []
+            },
+            {
+              "text": "this means we may add new product features or enhancements from time to time as well as remove some features, and if these actions do not materially affect your rights or obligations, we may not provide you with notice before taking them.we may even suspend the services entirely, in which event we will notify you in advance unless extenuating circumstances, such as safety or security concerns, prevent us from doing so.",
+              "categories": [
+                "CH",
+                "CR",
+                "TER"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dense": {
+          "query": "to the extent permitted by law, the total liability of google, and its suppliers and distributors, for any claims under these terms, including for any implied warranties, is limited to the amount you paid us to use the services (or, if we choose, to supplying you the services again).",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.936,
+          "top3": [
+            {
+              "text": "to the maximum extent permitted by applicable law, the total liability of under armour, for any claim under these terms, including for any implied warranties, is limited to the greater of one thousand dollars (us $ 1,000.00) or the amount you paid us to use the applicable service (s) in the past twelve months.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "in conjunction with the limitation of warranties as explained above, you expressly understand and agree that any claim against us shall be limited to the amount you paid, if any, for use of products and/or services.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "regardless of the previous paragraphs, if we are found to be liable, our liability to you or to any third party is limited to the greater of (a) any amounts due under the ebay money back guarantee up to the price the item sold for on ebay (including any applicable sales tax) and its original shipping costs, (b) the amount of fees in dispute not to exceed the total fees, which you paid to us in the 12 months prior to the action giving rise to the liability, or (c) $ 100.",
+              "categories": [
+                "LTD"
+              ]
+            }
+          ]
+        },
+        "bm25": {
+          "query": "to the extent permitted by law, the total liability of google, and its suppliers and distributors, for any claims under these terms, including for any implied warranties, is limited to the amount you paid us to use the services (or, if we choose, to supplying you the services again).",
+          "categories": [
+            "LTD"
+          ],
+          "ndcg@10": 0.293,
+          "top3": [
+            {
+              "text": "to the maximum extent permitted by applicable law, the total liability of under armour, for any claim under these terms, including for any implied warranties, is limited to the greater of one thousand dollars (us $ 1,000.00) or the amount you paid us to use the applicable service (s) in the past twelve months.",
+              "categories": [
+                "LTD"
+              ]
+            },
+            {
+              "text": "to the fullest extent permitted by law, dropbox and its affiliates, suppliers and distributors make no warranties, either express or implied, about the services.",
+              "categories": []
+            },
+            {
+              "text": "accordingly, to the extent permitted by applicable law, we exclude all express or implied warranties, terms and conditions including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.",
+              "categories": []
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "selection": {
+    "selected": "bm25",
+    "numeric_rule_result": "contracts_bert",
+    "production_gate_rejected": {
+      "contracts_bert": "Section 8 gate: +0.024 dev nDCG@10 does not justify ~80x latency, +441 MB model and the weakest paraphrase-probe behaviour (dev-only decision, pre-holdout)."
+    },
+    "frozen_at": "2026-10-16T17:48:15+00:00",
+    "rule": "start at bm25; switch to a more complex method only if dev nDCG@10 gain >= 0.02 and it wins on >= 60% of dev query contracts; then apply the plan section 8 production gate",
+    "rule_log": [
+      "minilm vs bm25: gain=-0.1167, contract win share=0.04 -> keep bm25",
+      "contracts_bert vs bm25: gain=+0.0243, contract win share=0.72 -> switch"
+    ],
+    "split_seed": 20261016,
+    "dev_ndcg@10": {
+      "bm25": 0.6030940728715899,
+      "minilm": 0.48640840014119635,
+      "contracts_bert": 0.6274144553392206
+    }
+  }
+}

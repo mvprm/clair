@@ -1,0 +1,22 @@
+[
+  {
+    "group_id": "s_79545e21e969",
+    "text": "if you repeatedly infringe other people's intellectual property rights, we will disable your account when appropriate.",
+    "labelings": [
+      {
+        "contract": "Facebook",
+        "position": 54,
+        "unfair": true,
+        "categories": [
+          "TER"
+        ]
+      },
+      {
+        "contract": "Instagram",
+        "position": 96,
+        "unfair": false,
+        "categories": []
+      }
+    ]
+  }
+]

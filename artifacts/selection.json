@@ -1,0 +1,19 @@
+{
+  "selected": "bm25",
+  "numeric_rule_result": "contracts_bert",
+  "production_gate_rejected": {
+    "contracts_bert": "Section 8 gate: +0.024 dev nDCG@10 does not justify ~80x latency, +441 MB model and the weakest paraphrase-probe behaviour (dev-only decision, pre-holdout)."
+  },
+  "frozen_at": "2026-10-16T17:48:15+00:00",
+  "rule": "start at bm25; switch to a more complex method only if dev nDCG@10 gain >= 0.02 and it wins on >= 60% of dev query contracts; then apply the plan section 8 production gate",
+  "rule_log": [
+    "minilm vs bm25: gain=-0.1167, contract win share=0.04 -> keep bm25",
+    "contracts_bert vs bm25: gain=+0.0243, contract win share=0.72 -> switch"
+  ],
+  "split_seed": 20261016,
+  "dev_ndcg@10": {
+    "bm25": 0.6030940728715899,
+    "minilm": 0.48640840014119635,
+    "contracts_bert": 0.6274144553392206
+  }
+}

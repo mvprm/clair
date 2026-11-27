@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install runtime + test dependencies (BM25 only, no torch)
+        run: pip install -r requirements.txt pytest==9.1.1 httpx==0.28.1
+      - name: Build the selected (BM25) index
+        run: python scripts/build_index.py --methods selected
+      - name: Run tests
+        run: python -m pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t clair .
+      - name: Run container and smoke-test the API
+        run: |
+          docker run -d --name clair -p 8000:8000 clair
+          for i in $(seq 1 30); do curl -sf localhost:8000/ready && break; sleep 2; done
+          pip install -r requirements.txt pytest==9.1.1 httpx==0.28.1
+          API_URL=http://localhost:8000 python -m pytest tests/test_api.py -q

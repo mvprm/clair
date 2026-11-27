@@ -1,0 +1,716 @@
+{
+  "P11": {
+    "query": {
+      "id": "P11",
+      "subset": "final",
+      "intent": "A",
+      "type": "paraphrase",
+      "query": "You give up your right to join a group lawsuit against us."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "you also give up your right to participate in a class action or other class proceeding.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 19.7308
+        },
+        {
+          "text": "you are giving up your right to serve as a representative, as a private attorney general, or in any other representative capacity, or to participate as a member of a class of claimants, in any lawsuit involving any such dispute; and",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 16.6053
+        },
+        {
+          "text": "for example, copyright laws could prevent us from processing, maintaining, storing, backing-up and distributing certain content, unless you give us these rights.",
+          "categories": [],
+          "contracts": [
+            "Evernote"
+          ],
+          "score": 15.0198
+        },
+        {
+          "text": "you are giving up your right to have a trial by jury;",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 14.8748
+        },
+        {
+          "text": "you agree that by clicking \" join now \", \" join linkedin \", \" sign up \" or similar, registering, accessing or using our services (described below), you are agreeing to enter into a legally binding contract with linkedin (even if you are using our services on behalf of a company).",
+          "categories": [
+            "USE"
+          ],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 14.6808
+        }
+      ],
+      "minilm": [
+        {
+          "text": "you are giving up your right to serve as a representative, as a private attorney general, or in any other representative capacity, or to participate as a member of a class of claimants, in any lawsuit involving any such dispute; and",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.5578
+        },
+        {
+          "text": "you and snap group limited consent to the exclusive jurisdiction of those courts.",
+          "categories": [
+            "J"
+          ],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.5531
+        },
+        {
+          "text": "you agree not to sue us or bring arbitration in any other forum.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.5305
+        },
+        {
+          "text": "you also give up your right to participate in a class action or other class proceeding.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.523
+        },
+        {
+          "text": "in doing so, you give up your right to go to court to assert or defend any claims between you and the company (except for matters that may be taken to small-claims court).",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.5205
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "in doing so, you give up your right to go to court to assert or defend any claims between you and the company (except for matters that may be taken to small-claims court).",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.8778
+        },
+        {
+          "text": "you also give up your right to participate in a class action or other class proceeding.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.8744
+        },
+        {
+          "text": "if you ever wish to seek any relief from us, you agree to do it only through arbitration, and you waive the ability to pursue class action.",
+          "categories": [
+            "A"
+          ],
+          "contracts": [
+            "Viber"
+          ],
+          "score": 0.8583
+        },
+        {
+          "text": "you are giving up the right to litigate (or participate in as a party or class member) all disputes in court before a judge or jury.",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.8543
+        },
+        {
+          "text": "we will get your consent if we want to give third parties the right to publish your posts beyond the service.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8528
+        }
+      ]
+    }
+  },
+  "P12": {
+    "query": {
+      "id": "P12",
+      "subset": "final",
+      "intent": "LTD",
+      "type": "paraphrase",
+      "query": "The most we will ever owe you is what you paid us over the past year."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "our aggregate liability arising out of this statement or facebook will not exceed the greater of one hundred dollars ($ 100) or the amount you have paid us in the past twelve months.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 17.5749
+        },
+        {
+          "text": "tell us your name, address, how to contact you, what the problem is, and what you want.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 17.1221
+        },
+        {
+          "text": "if your payment method fails or your account is past due, we may collect fees owed by charging other payment methods on file with us, retain collection agencies and legal counsel, and, for accounts over 180 days past due, request that paypal deduct the amount owed from your paypal account balance.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 17.0923
+        },
+        {
+          "text": "if we owe you a payment, then you agree to timely and accurately provide us with any information we need to get that payment to you.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 16.58
+        },
+        {
+          "text": "if you cancel, your cancellation will be effective immediately, but academia.edu will allow you to access the subscription features until the most recently paid-up subscription period ends, and then we will terminate your access.",
+          "categories": [],
+          "contracts": [
+            "Academia"
+          ],
+          "score": 16.3675
+        }
+      ],
+      "minilm": [
+        {
+          "text": "our aggregate liability relating to, arising out of, or in any way in connection with our terms, us, or our services will not exceed the greater of one hundred dollars ($ 100) or the amount you have paid us in the past twelve months.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "WhatsApp"
+          ],
+          "score": 0.4893
+        },
+        {
+          "text": "if we owe you a payment, then you agree to timely and accurately provide us with any information we need to get that payment to you.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.4736
+        },
+        {
+          "text": "this is the only billing statement that we provide.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.4698
+        },
+        {
+          "text": "you'll honor your payment obligations and you are okay with us storing your payment information.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.466
+        },
+        {
+          "text": "you can find information about payments, credits and refunds in our payments policy.",
+          "categories": [],
+          "contracts": [
+            "Viber"
+          ],
+          "score": 0.4656
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "other than for the types of liability we can not limit by law (as described in this section), we limit our liability to you to the greater of $ 20 usd or 100% of any amount you've paid under your current service plan with dropbox.",
+          "categories": [
+            "LTD"
+          ],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.8541
+        },
+        {
+          "text": "we may bill you at the same time for more than one of your prior billing periods for amounts that haven't previously been processed.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8429
+        },
+        {
+          "text": "if we discontinue services in this way before the end of any fixed or minimum term you have paid us for, we'll refund the portion of the fees you have pre-paid but haven't received services for.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.8429
+        },
+        {
+          "text": "we may change these terms at any time, and we'll tell you when we do.",
+          "categories": [
+            "CH"
+          ],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8401
+        },
+        {
+          "text": "we may send you a reminder when your free trial is about to end, but we do not guarantee any such notifications.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 0.839
+        }
+      ]
+    }
+  },
+  "P13": {
+    "query": {
+      "id": "P13",
+      "subset": "final",
+      "intent": "TER (conditional)",
+      "type": "negation/condition",
+      "query": "Unless the law requires it, we do not have to explain why we suspended your access."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "this is why we have different features allowing you to do so.",
+          "categories": [],
+          "contracts": [
+            "Viber"
+          ],
+          "score": 23.4529
+        },
+        {
+          "text": "your privacy is very important to us, which is why we've created a separate privacy policy in order to explain in detail how we collect, manage, process, secure, and store your private information.",
+          "categories": [],
+          "contracts": [
+            "Atlas"
+          ],
+          "score": 21.5512
+        },
+        {
+          "text": "unless the local law where you are located requires otherwise, we are not required to provide refunds, benefits or other compensation if you request deletion of your account.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 20.6196
+        },
+        {
+          "text": "you will not create another account if we have already disabled your account, unless you have our written permission to do so.",
+          "categories": [],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 19.3672
+        },
+        {
+          "text": "we do not have to notify the player before we do this.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 18.6237
+        }
+      ],
+      "minilm": [
+        {
+          "text": "we may suspend, or terminate your access to or use of our services anytime for any reason, such as if you violate the letter or spirit of our terms and polices, or create harm, risk, or possible legal exposure for us, our users, or others.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Masquerade"
+          ],
+          "score": 0.691
+        },
+        {
+          "text": "we reserve the right to suspend or terminate your access to the services with notice to you if: (a) you're in breach of these terms, (b) you're using the services in a manner that would cause a real risk of harm or loss to us or other users, or (c) you don't have a paid account and haven't accessed our services for 12 consecutive months.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.6507
+        },
+        {
+          "text": "we may modify, suspend, or terminate your access to or use of our services anytime for any reason, such as if you violate the letter or spirit of our terms or create harm, risk, or possible legal exposure for us, our users, or others.",
+          "categories": [
+            "CH",
+            "TER"
+          ],
+          "contracts": [
+            "WhatsApp"
+          ],
+          "score": 0.6352
+        },
+        {
+          "text": "upon suspension or termination, your right to use the resources we provide will immediately cease, and we reserve the right to remove or delete any information that you may have on file with us, including any account or login information.",
+          "categories": [
+            "CR"
+          ],
+          "contracts": [
+            "Atlas"
+          ],
+          "score": 0.624
+        },
+        {
+          "text": "we reserve the right to terminate your right to access and use the services if you violate these terms or any other terms or policies referenced herein, or if you otherwise create risk or possible legal exposure for us.",
+          "categories": [
+            "TER"
+          ],
+          "contracts": [
+            "Oculus"
+          ],
+          "score": 0.6148
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "unless the local law where you are located requires otherwise, we are not required to provide refunds, benefits or other compensation if you request deletion of your account.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.8752
+        },
+        {
+          "text": "if we disable your account for a violation of our terms, you will not create another account without our permission.",
+          "categories": [],
+          "contracts": [
+            "WhatsApp"
+          ],
+          "score": 0.8683
+        },
+        {
+          "text": "you will not create another account if we have already disabled your account, unless you have our written permission to do so.",
+          "categories": [],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 0.8667
+        },
+        {
+          "text": "you do not need to specifically inform youtube when you stop using the service.",
+          "categories": [],
+          "contracts": [
+            "YouTube"
+          ],
+          "score": 0.8654
+        },
+        {
+          "text": "if you do not want us to have this access, you should not consent to support through the remote access tool, and we will assist you through other means.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.8642
+        }
+      ]
+    }
+  },
+  "P14": {
+    "query": {
+      "id": "P14",
+      "subset": "final",
+      "intent": "CH (fair variant)",
+      "type": "negation/condition",
+      "query": "We will email you thirty days before any change to these terms takes effect."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "we will also provide you with notice of the modifications by email at least thirty (30) days before the date they become effective.",
+          "categories": [],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 25.5552
+        },
+        {
+          "text": "if you do not agree to the price change, you must cancel and stop using the services before the price change takes effect.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 24.5524
+        },
+        {
+          "text": "we may change the price of the services at any time and if you have a recurring purchase, we will notify you by email at least 15 days before the price change.",
+          "categories": [
+            "CH"
+          ],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 23.8473
+        },
+        {
+          "text": "we will notify you at least 30 days before these new terms of use apply to you.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 21.8306
+        },
+        {
+          "text": "we may change the fees in effect but will give you advance notice of these changes via a message to the email address associated with your account.",
+          "categories": [
+            "CH"
+          ],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 20.2862
+        }
+      ],
+      "minilm": [
+        {
+          "text": "we will provide you 30 days ' notice by posting the amended terms.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.8005
+        },
+        {
+          "text": "these updated terms will be effective no less than 30 days from when we notify you.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.789
+        },
+        {
+          "text": "we will notify you at least 30 days before these new terms of use apply to you.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.7768
+        },
+        {
+          "text": "we will notify you at least 30 calendar days in advance of any such change.",
+          "categories": [],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 0.7234
+        },
+        {
+          "text": "we will also provide you with notice of the modifications by email at least thirty (30) days before the date they become effective.",
+          "categories": [],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.6942
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "we will notify you at least 30 days before these new terms of use apply to you.",
+          "categories": [],
+          "contracts": [
+            "Netflix"
+          ],
+          "score": 0.9241
+        },
+        {
+          "text": "we will provide you 30 days ' notice by posting the amended terms.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.9107
+        },
+        {
+          "text": "these updated terms will be effective no less than 30 days from when we notify you.",
+          "categories": [],
+          "contracts": [
+            "Dropbox"
+          ],
+          "score": 0.9019
+        },
+        {
+          "text": "we will inform you about your right to terminate the agreement in the notification email.",
+          "categories": [],
+          "contracts": [
+            "Airbnb"
+          ],
+          "score": 0.8924
+        },
+        {
+          "text": "we will notify you before we make material changes to these terms and give you an opportunity to review the revised terms before continuing to use the fitbit service.",
+          "categories": [],
+          "contracts": [
+            "Fitbit"
+          ],
+          "score": 0.8886
+        }
+      ]
+    }
+  },
+  "P15": {
+    "query": {
+      "id": "P15",
+      "subset": "final",
+      "intent": "none (privacy)",
+      "type": "off-category",
+      "query": "Your personal information may be shared with advertising partners."
+    },
+    "results": {
+      "bm25": [
+        {
+          "text": "remember that shared or publicly available information may be used and re-shared by other users on spotify or across the web, so please use spotify carefully and be mindful of your account settings.",
+          "categories": [],
+          "contracts": [
+            "Spotify"
+          ],
+          "score": 15.3996
+        },
+        {
+          "text": "when you use an application, the application may ask for your permission to access your content and information as well as content and information that others have shared with you.",
+          "categories": [],
+          "contracts": [
+            "Facebook"
+          ],
+          "score": 14.5093
+        },
+        {
+          "text": "further, by accessing and using our services, you understand and agree that your personal data (as that term is defined in our privacy policy) and user-generated content (defined below) that is shared with a service may also be shared among the entirety of under armour and its other services.",
+          "categories": [],
+          "contracts": [
+            "Endomondo"
+          ],
+          "score": 14.3681
+        },
+        {
+          "text": "in consideration for duolingo granting you access to and use of the service, you agree that duolingo and its third party providers and partners may place such advertising in connection with the display of content or information submitted by you or others.",
+          "categories": [],
+          "contracts": [
+            "Duolingo"
+          ],
+          "score": 13.0423
+        },
+        {
+          "text": "in consideration for snap group limited letting you access and use the services, you agree that we, snap inc., our affiliates, and our third-party partners may place advertising on the services, including personalized advertising based upon the information you provide us or we collect or obtain about you.",
+          "categories": [],
+          "contracts": [
+            "Snap"
+          ],
+          "score": 12.6818
+        }
+      ],
+      "minilm": [
+        {
+          "text": "our privacy policy explains what information we share with advertisers.",
+          "categories": [],
+          "contracts": [
+            "Zynga"
+          ],
+          "score": 0.7206
+        },
+        {
+          "text": "for more information regarding the information we collect from you and how we use it, please consult our privacy policy.",
+          "categories": [],
+          "contracts": [
+            "Tinder"
+          ],
+          "score": 0.6453
+        },
+        {
+          "text": "when you share information, others can see, copy and use that information.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.6363
+        },
+        {
+          "text": "your confidential information and your privacy",
+          "categories": [],
+          "contracts": [
+            "Skype"
+          ],
+          "score": 0.6218
+        },
+        {
+          "text": "any personal information you post on the website will be used in accordance with our privacy policy.",
+          "categories": [],
+          "contracts": [
+            "TripAdvisor"
+          ],
+          "score": 0.6195
+        }
+      ],
+      "contracts_bert": [
+        {
+          "text": "this user information may include information from your facebook and similar social networking profiles.",
+          "categories": [],
+          "contracts": [
+            "Headspace"
+          ],
+          "score": 0.8818
+        },
+        {
+          "text": "we provide information to help copyright holders manage their intellectual property online.",
+          "categories": [],
+          "contracts": [
+            "Google"
+          ],
+          "score": 0.8754
+        },
+        {
+          "text": "information and content that you share or post may be seen by other members or visitors.",
+          "categories": [],
+          "contracts": [
+            "LinkedIn"
+          ],
+          "score": 0.8742
+        },
+        {
+          "text": "you may use catalog content solely in your ebay listings.",
+          "categories": [],
+          "contracts": [
+            "eBay"
+          ],
+          "score": 0.874
+        },
+        {
+          "text": "you are permitted to use your personal skype account at work for your own business communications.",
+          "categories": [],
+          "contracts": [
+            "Microsoft"
+          ],
+          "score": 0.8738
+        }
+      ]
+    }
+  }
+}

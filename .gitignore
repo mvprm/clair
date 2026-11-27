@@ -1,0 +1,20 @@
+# Environments and caches
+.venv/
+__pycache__/
+.pytest_tmp/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+
+# Rebuilt artifacts (see scripts/build_index.py)
+artifacts/models/
+artifacts/*.npy
+artifacts/corpus.json
+
+# Local scratch / generated output
+tmp/
+output/
+.archify/
+*.zip
+*.rar
+~$*.docx

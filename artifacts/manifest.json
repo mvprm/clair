@@ -1,0 +1,14 @@
+{
+  "built_at": "2026-10-16T17:51:35+00:00",
+  "input_fingerprint": "cd201cb66de15f9a1f29286e458318704aab8242e10831325af13c8def070ab0",
+  "preprocessing_version": "1.0",
+  "n_sentences": 9414,
+  "n_groups": 9232,
+  "n_conflicts": 1,
+  "indexed_methods": [
+    "bm25"
+  ],
+  "models": {},
+  "selected_backend": "bm25",
+  "split_seed": 20261016
+}

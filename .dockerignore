@@ -1,0 +1,16 @@
+.venv
+**/__pycache__
+.pytest_tmp
+.pytest_cache
+artifacts/*
+!artifacts/selection.json
+!artifacts/classifier.joblib
+results
+notebooks
+report
+tests
+*.log
+*.docx
+data/ToS/OriginalTaggedDocuments
+data/ToS/Postags
+data/ToS/Trees

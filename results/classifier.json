@@ -1,0 +1,198 @@
+{
+  "run_at": "2026-10-16T17:14:30+00:00",
+  "split_seed": 7,
+  "split": {
+    "train": [
+      "9gag",
+      "Academia",
+      "Amazon",
+      "Atlas",
+      "Booking",
+      "Dropbox",
+      "Duolingo",
+      "Evernote",
+      "Facebook",
+      "Fitbit",
+      "Instagram",
+      "LindenLab",
+      "LinkedIn",
+      "Masquerade",
+      "Moves-app",
+      "Nintendo",
+      "Onavo",
+      "PokemonGo",
+      "Rovio",
+      "Spotify",
+      "Tinder",
+      "TripAdvisor",
+      "TrueCaller",
+      "Uber",
+      "Viber",
+      "Yahoo",
+      "YouTube",
+      "Zynga",
+      "eBay",
+      "musically"
+    ],
+    "dev": [
+      "Crowdtangle",
+      "Deliveroo",
+      "Google",
+      "Headspace",
+      "Skype",
+      "Skyscanner",
+      "Supercell",
+      "Twitter",
+      "Vivino",
+      "WorldOfWarcraft"
+    ],
+    "test": [
+      "Airbnb",
+      "Betterpoints_UK",
+      "Endomondo",
+      "Microsoft",
+      "Netflix",
+      "Oculus",
+      "Snap",
+      "Syncme",
+      "Vimeo",
+      "WhatsApp"
+    ]
+  },
+  "sizes": {
+    "train": {
+      "n": 5124,
+      "unfair": 587
+    },
+    "dev": {
+      "n": 1757,
+      "unfair": 229
+    },
+    "test": {
+      "n": 2351,
+      "unfair": 200
+    }
+  },
+  "purged_duplicates": {
+    "dev": 14,
+    "test": 54
+  },
+  "c_grid_dev_pr_auc": {
+    "0.01": 0.722588092186753,
+    "0.1": 0.7523382917515221,
+    "1.0": 0.7865424447517644,
+    "10.0": 0.8002711793686778,
+    "100.0": 0.7941487562703038
+  },
+  "selected_c": 10.0,
+  "threshold": 0.4163720272693287,
+  "dev": {
+    "precision": 0.7393162393162394,
+    "recall": 0.7554585152838428,
+    "f1": 0.7473002159827213,
+    "pr_auc": 0.8002711793686778,
+    "accuracy": 0.93340922026181,
+    "confusion_matrix": {
+      "tn": 1467,
+      "fp": 61,
+      "fn": 56,
+      "tp": 173
+    }
+  },
+  "dev_at_0.5": {
+    "precision": 0.7766990291262136,
+    "recall": 0.6986899563318777,
+    "f1": 0.735632183908046,
+    "pr_auc": 0.8002711793686778,
+    "accuracy": 0.9345475241889585,
+    "confusion_matrix": {
+      "tn": 1482,
+      "fp": 46,
+      "fn": 69,
+      "tp": 160
+    }
+  },
+  "test": {
+    "precision": 0.6341463414634146,
+    "recall": 0.78,
+    "f1": 0.6995515695067265,
+    "pr_auc": 0.7656289625903989,
+    "accuracy": 0.9430029774564015,
+    "confusion_matrix": {
+      "tn": 2061,
+      "fp": 90,
+      "fn": 44,
+      "tp": 156
+    }
+  },
+  "test_at_0.5": {
+    "precision": 0.6651376146788991,
+    "recall": 0.725,
+    "f1": 0.69377990430622,
+    "pr_auc": 0.7656289625903989,
+    "accuracy": 0.9455550829434284,
+    "confusion_matrix": {
+      "tn": 2078,
+      "fp": 73,
+      "fn": 55,
+      "tp": 145
+    }
+  },
+  "test_always_negative": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "pr_auc": 0.08507018290089324,
+    "accuracy": 0.9149298170991068,
+    "confusion_matrix": {
+      "tn": 2151,
+      "fp": 0,
+      "fn": 200,
+      "tp": 0
+    }
+  },
+  "top_unfair_features": [
+    "terminate",
+    "liable",
+    "liability",
+    "be liable",
+    "remove",
+    "suspend",
+    "for any",
+    "discretion",
+    "courts",
+    "or",
+    "without notice",
+    "any",
+    "time",
+    "change",
+    "we",
+    "liable for",
+    "changes",
+    "suspension",
+    "liability to",
+    "be"
+  ],
+  "top_fair_features": [
+    "you may",
+    "not",
+    "software",
+    "may not",
+    "written",
+    "license",
+    "you will",
+    "please",
+    "offer",
+    "rights",
+    "we will",
+    "an",
+    "support",
+    "are",
+    "not agree",
+    "person",
+    "specific",
+    "feedback",
+    "purpose",
+    "assign"
+  ]
+}

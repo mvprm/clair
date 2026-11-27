@@ -1,0 +1,7 @@
+# Runtime additions for dense backends (MiniLM / CONTRACTS-BERT), CPU-only torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+transformers==5.20.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==1.33.0
