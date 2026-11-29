@@ -1,6 +1,7 @@
 # CLAIR — Clause Intelligence and Retrieval
 
 [![CI](https://github.com/mvprm/clair/actions/workflows/ci.yml/badge.svg)](https://github.com/mvprm/clair/actions/workflows/ci.yml)
+[![Live demo on Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20demo-Hugging%20Face%20Spaces-yellow)](https://huggingface.co/spaces/mvprm/clair)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-service-009688)
 ![Docker](https://img.shields.io/badge/docker-ready-2496ED)
@@ -14,6 +15,8 @@ The project is built as an evidence-driven retrieval study packaged as a product
 three retrieval backends were benchmarked on contract-disjoint splits, and the serving backend was chosen
 with a **pre-registered selection rule** before the held-out data was scored.
 No generative LLMs and no RAG are used.
+
+**Try it live:** <https://huggingface.co/spaces/mvprm/clair> (free hardware; the first request after the Space has been idle may take up to a minute).
 
 <p align="center">
   <img src="docs/images/search_and_classify.png" alt="CLAIR web UI: a termination clause is flagged as potentially unfair and the five most similar clauses from real Terms of Service are listed with their source contracts" width="780">
@@ -74,6 +77,14 @@ data/ToS ──► validate & align labels ──► normalize ──► group d
                                                  ── /classify ──► TF-IDF + LR ──► probability vs tuned threshold
                                                  ── /ready, /health, / (static UI)
 ```
+
+## Deployment (Hugging Face Spaces)
+
+The live demo runs this repository's Docker image on a Hugging Face Docker Space.
+After CI passes on `main`, [`deploy-space.yml`](.github/workflows/deploy-space.yml) copies only the files the image needs
+(the app, the index build script, the frozen artifacts and the CLAUDETTE sentence and label files) together with
+[`space/README.md`](space/README.md), which holds the Space configuration, and uploads them to the Space.
+Setup: create a Hugging Face write token and save it as the repository secret `HF_TOKEN`.
 
 ## Quick start (Docker)
 

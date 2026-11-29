@@ -26,7 +26,8 @@ RUN python scripts/build_index.py --methods selected
 COPY artifacts/classifier.joblib artifacts/classifier.joblib
 
 ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
-RUN useradd --create-home appuser && chown -R appuser /srv
+# Hugging Face Spaces runs containers as UID 1000; the explicit UID keeps that consistent.
+RUN useradd --create-home --uid 1000 appuser && chown -R appuser /srv
 USER appuser
 
 EXPOSE 8000

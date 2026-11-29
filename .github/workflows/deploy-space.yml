@@ -1,0 +1,82 @@
+name: Deploy to Hugging Face Space
+
+# Runs after CI succeeds on main (or manually). Copies only the files the Docker image
+# needs into a staging folder and uploads it to the Space. upload_folder stores binaries
+# such as classifier.joblib with LFS/Xet automatically.
+# Setup: add a repository secret HF_TOKEN (a Hugging Face token with write access).
+# Optional: a repository variable HF_SPACE (default: mvprm/clair).
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-space
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_SPACE: ${{ vars.HF_SPACE || 'mvprm/clair' }}
+      DEPLOY_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.DEPLOY_SHA }}
+
+      - name: Check for token
+        id: token
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::warning::HF_TOKEN secret is not set; skipping the Space deployment."
+            echo "present=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Stage Space files
+        if: steps.token.outputs.present == 'true'
+        run: |
+          set -euo pipefail
+          S=_space
+          mkdir -p "$S/scripts" "$S/artifacts" "$S/data/ToS"
+          cp Dockerfile .dockerignore requirements.txt requirements-dense.txt LICENSE "$S/"
+          cp space/README.md "$S/README.md"
+          cp -r app "$S/app"
+          cp scripts/build_index.py "$S/scripts/"
+          cp artifacts/selection.json artifacts/classifier.joblib "$S/artifacts/"
+          cp -r data/ToS/Sentences data/ToS/Labels data/ToS/Labels_* "$S/data/ToS/"
+          find "$S" -name __pycache__ -prune -exec rm -rf {} +
+          du -sh "$S"
+
+      - uses: actions/setup-python@v5
+        if: steps.token.outputs.present == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Upload to the Space
+        if: steps.token.outputs.present == 'true'
+        run: |
+          pip install "huggingface_hub>=0.34"
+          python - <<'EOF'
+          import os
+          from huggingface_hub import HfApi
+
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          space = os.environ["HF_SPACE"]
+          api.create_repo(space, repo_type="space", space_sdk="docker", exist_ok=True)
+          api.upload_folder(
+              repo_id=space,
+              repo_type="space",
+              folder_path="_space",
+              delete_patterns="*",  # mirror exactly: remove files no longer in the bundle
+              commit_message=f"Deploy {os.environ['DEPLOY_SHA'][:7]} from GitHub",
+          )
+          print(f"Deployed to https://huggingface.co/spaces/{space}")
+          EOF
